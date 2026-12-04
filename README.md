@@ -271,4 +271,25 @@ When asking Claude Code, Cursor, or Codex to build or customize a 3D interactive
 ## Contributing & License
 
 - Want to submit an awesome 3D AI-buildable website, share a WebGL resource, or vote on the next **Road to 50+50** free unlock? Read [CONTRIBUTING.md](CONTRIBUTING.md).
-- This awesome list and all 35 free starter assets are licensed under the **[MIT License](LICENSE)**.
+- This awesome list and all permanently free starter assets are licensed under the **[MIT License](LICENSE)**.
+
+---
+
+## 中文速览（适合 Claude Code / Cursor / Codex / Antigravity / OpenClaw）
+
+**`awesome-3d-ai-websites`** 是由 [Motion3D](https://motion3d.dev/zh/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) 维护的 **3D 交互网站与 WebGL/Three.js AI 编程导航库**，收录持续周更的 100% 原创 60fps 实机可交互 3D 网站蓝图（全站整站、3D 首屏、拟物交互组件、WebGL2/GLSL 着色器）以及 **HTML-to-MP4 视觉视频 Agent Skills**：
+
+- **永久免费 MIT 商用起步区**：所有标注 `MIT Free` 的 3D 网页模板与免费视频 Skills 均无需登录、无需 API Key，支持个人与商业项目直接使用。
+- **给 AI 编程智能体（Claude Code / Cursor / Codex / Antigravity / OpenClaw）的两行接入方式**：
+  ```bash
+  # 1. 安装轻量级 Motion3D Agent 路由 Skill（全仓 < 200 KB，内置免费索引与离线起步源码）
+  npx skills add maomyu/motion3d-skills
+
+  # 2. 挂载官方动态 MCP Server（实时检索全站持续更新的 3D 蓝图与视频 Skills，免费资产零 Key 直装）
+  claude mcp add motion3d -- npx -y motion3d-mcp
+  ```
+- **前端项目 Shadcn CLI 一键拉取免费 3D / WebGL 组件**（需已有 `components.json`，输出零构建静态目录 `motion3d/<slug>/`，用 `npx serve motion3d/<slug>` 本地预览）：
+  ```bash
+  npx shadcn@latest add https://motion3d.dev/r/dither-tide.json
+  ```
+- **在线 1:1 实机预览与最新目录**：由于 3D 作品与视频 Skills 持续高频上新，最新全量列表请直接访问 [motion3d.dev/zh](https://motion3d.dev/zh/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) 或通过 `motion3d-mcp` 动态查询。
