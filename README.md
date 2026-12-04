@@ -27,13 +27,13 @@ Maintained by [**Motion3D**](https://motion3d.dev/?utm_source=github&utm_medium=
 ## Quick Install Strip
 
 ```bash
-# 1. Install the thin Motion3D Agent Router Skill (< 300 KB, 34 free assets indexed)
+# 1. Install the thin Motion3D Agent Router Skill (< 200 KB, 34 free assets indexed)
 npx skills add maomyu/motion3d-skills
 
 # 2. Connect official Motion3D MCP Server (zero API key needed for all 34 free assets)
 claude mcp add motion3d -- npx -y motion3d-mcp
 
-# 3. Or pull a free WebGL2 shader block directly via Shadcn CLI (zero MCP needed)
+# 3. Or pull a free WebGL2 shader block directly via Shadcn CLI (requires components.json; outputs static folder motion3d/<slug>/ — serve via npx serve motion3d/dither-tide)
 npx shadcn@latest add https://motion3d.dev/r/dither-tide.json
 ```
 
