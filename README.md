@@ -1,295 +1,203 @@
+<div align="center">
+
 # Awesome 3D AI Websites [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE) [![Live 3D Sites](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmotion3d.dev%2Fstats.json&query=%24.works_total&suffix=%2B&label=Live%203D%20Sites&color=2563eb)](#section-2--curated-live-3d--webgl-showcase-directory-86-sites) [![Video Skills](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmotion3d.dev%2Fstats.json&query=%24.skills_total&suffix=%2B&label=Video%20Skills&color=7c3aed)](#section-3--visual-video-agent-skills-overview-195-skills) [![Free Commercial Assets](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmotion3d.dev%2Fstats.json&query=%24.free_total&suffix=%20Live&label=Free%20MIT%20Assets&color=16a34a)](#section-1--permanently-free-commercial-starter-pack-35-mit-assets) [![Road to 50+50](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmotion3d.dev%2Fstats.json&query=%24.free_total&suffix=%2F100%20Unlocked&label=Road%20to%2050%2B50&color=ea580c)](#road-to-5050-community-unlock-milestones)
+**A community-curated list of live 60fps 3D & WebGL/WebGPU websites, open-source 3D engines, GLSL shader libraries, AI coding agent skills (Three.js + HTML-to-MP4), and free MIT starter blocks.**
 
-> **A curated directory of 86+ live 60fps 3D/WebGL interactive websites, 35 permanently free MIT starter assets (9 3D web templates + 26 HTML-to-MP4 Visual Video Skills), and battle-tested 3D web engineering resources built for AI coding agents (Claude Code, Cursor, Codex, Antigravity, OpenClaw).**
+[![License: MIT](https://img.shields.io/badge/License-MIT-22c55e.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-2563eb.svg)](CONTRIBUTING.md)
+[![Free MIT Starters](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmotion3d.dev%2Fstats.json&query=%24.free_total&suffix=%20Live&label=Free%20MIT%20Starters&color=16a34a)](#free-mit-3d--video-starters-maintainer-showcase)
+[![Road to 50+50 Vote](https://img.shields.io/badge/Vote-Road%20to%2050%2B50-ea580c)](https://github.com/maomyu/awesome-3d-ai-websites/issues/1)
 
-Maintained by [**Motion3D**](https://motion3d.dev/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · Install the thin agent router via [**motion3d-skills**](https://github.com/maomyu/motion3d-skills) · Connect live search via [**motion3d-mcp**](https://github.com/maomyu/motion3d-mcp).
+[Live 3D Showcases](#award-winning-live-3d--webgl-websites) · [3D Engines](#core-3d-web-engines--framework-bindings) · [Shaders & Motion](#shaders-scroll--kinetic-motion) · [AI Agent 3D & Video Skills](#ai-coding-agent-3d--video-skills) · [Free MIT Starters](#free-mit-3d--video-starters-maintainer-showcase) · [中文速览](#-中文速览)
+
+</div>
+
+---
+
+> **Transparency Note:** This community list is maintained by [Motion3D](https://motion3d.dev). Maintainer-authored free MIT starters and tools are explicitly tagged `(Maintainer · Free MIT)` and kept strictly balanced alongside independent community benchmarks and open-source infrastructure. Community PRs for high-craft live 3D sites and OSS tools are warmly welcomed — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Contents
 
-- [Quick Install Strip](#quick-install-strip)
-- [Road to 50+50 Community Unlock Milestones](#road-to-5050-community-unlock-milestones)
-- [Section 1 — Permanently Free Commercial Starter Pack (35 MIT Assets)](#section-1--permanently-free-commercial-starter-pack-35-mit-assets)
-  - [9 Free 3D & WebGL Websites / Blocks](#9-free-3d--webgl-websites--blocks)
-  - [26 Free Visual Video Agent Skills](#26-free-visual-video-agent-skills)
-- [Section 2 — Curated Live 3D & WebGL Showcase Directory (86 Sites)](#section-2--curated-live-3d--webgl-showcase-directory-86-sites)
-  - [Full Commercial Websites (26)](#full-commercial-websites-26)
-  - [Interactive Hero Landings (24)](#interactive-hero-landings-24)
-  - [Tactile Interactive UI & Hardware (20)](#tactile-interactive-ui--hardware-20)
-  - [WebGL2 & GLSL Shaders (16)](#webgl2--glsl-shaders-16)
-- [Section 3 — Visual Video Agent Skills Overview (195 Skills)](#section-3--visual-video-agent-skills-overview-195-skills)
-- [Section 4 — Curated 3D Web Engineering & AI Vibe-Coding Resources](#section-4--curated-3d-web-engineering--ai-vibe-coding-resources)
-- [Contributing & License](#contributing--license)
+- [Award-Winning Live 3D & WebGL Websites](#award-winning-live-3d--webgl-websites)
+- [Core 3D Web Engines & Framework Bindings](#core-3d-web-engines--framework-bindings)
+- [Shaders, Scroll & Kinetic Motion](#shaders-scroll--kinetic-motion)
+- [AI Coding Agent 3D & Video Skills](#ai-coding-agent-3d--video-skills)
+- [Free MIT 3D & Video Starters (Maintainer Showcase)](#free-mit-3d--video-starters-maintainer-showcase)
+- [Performance, Profiling & Asset Pipelines](#performance-profiling--asset-pipelines)
+- [Road to 50+50 Community Unlock Vote](#road-to-5050-community-unlock-vote)
+- [中文速览](#-中文速览)
 
 ---
 
-## Quick Install Strip
+## Award-Winning Live 3D & WebGL Websites
 
-```bash
-# 1. Install the thin Motion3D Agent Router Skill (< 200 KB, 35 free assets indexed)
-npx skills add maomyu/motion3d-skills
+Real, publicly accessible interactive 3D websites and creative-coding showcases worth studying for lighting, physics, camera choreography, and 60fps performance:
 
-# 2. Connect official Motion3D MCP Server (zero API key needed for all 35 free assets)
-claude mcp add motion3d -- npx -y motion3d-mcp
+- [Bruno Simon Portfolio](https://bruno-simon.com) — Iconic interactive Three.js + Cannon.js portfolio where visitors drive a physics-simulated 3D jeep through a playable world.
+- [Lusion](https://lusion.co) — Creative studio pushing custom WebGL soft-body physics, real-time cloth simulation, and fluid page transitions.
+- [Active Theory](https://activetheory.net) — Custom Hydra WebGL engine powering tactile spatial brand worlds and interactive stories.
+- [Igloo Inc.](https://www.igloo.inc) — Brutalist crystalline WebGL2/Three.js experience featuring frosted-glass refractive cubes and precision spatial audio.
+- [Stripe Globe Engineering](https://stripe.com/blog/globe) — Deep technical breakdown of Stripe's iconic 60fps WebGL interactive world globe and custom shader arcs.
+- [Slow Roads](https://slowroads.io) — Procedural endless Three.js scenic driving simulator generating infinite terrain and weather directly in the browser.
+- [Coastal World](https://coastalworld.com) — Stylized low-poly Three.js island exploration experience with smooth camera rails and crisp lighting.
+- [Neal.fun](https://neal.fun) — Collection of viral interactive web physics playgrounds and playful browser-native experiments.
+- [Patrick Heng](https://patrickheng.com) — High-craft creative developer portfolio demonstrating smooth WebGL mesh distortion and restrained typography.
+- [Studio Freight](https://studiofreight.com) — Creators of Lenis showcasing tactile scroll-choreographed brand sites and WebGL micro-interactions.
+- [Three.js Official Examples](https://threejs.org/examples/) — 400+ official WebGL2 and WebGPU reference scenes covering PBR materials, instancing, shadows, and post-processing.
+- [React Three Fiber Examples](https://r3f.docs.pmnd.rs/getting-started/examples) — Curated Poimandres gallery of declarative Three.js scenes, physics rigs, and glass shaders in React.
+- [Codrops WebGL Archive](https://tympanus.net/codrops/tag/webgl/) — Long-running editorial archive of production WebGL, GLSL, and kinetic UI tutorials with live demos and source code.
+- [Shadertoy](https://www.shadertoy.com) — The world's largest live community gallery of real-time procedural GLSL fragment shaders and raymarching studies.
 
-# 3. Or pull a free WebGL2 shader block directly via Shadcn CLI (requires components.json; outputs static folder motion3d/<slug>/ — serve via npx serve motion3d/dither-tide)
-npx shadcn@latest add https://motion3d.dev/r/dither-tide.json
-```
+---
 
-## Road to 50+50 Community Unlock Milestones
+## Core 3D Web Engines & Framework Bindings
 
-As the community grows and the studio ships new original works, we permanently unlock more MIT-licensed 3D websites and Visual Video Skills for everyone:
+Battle-tested open-source engines, declarative framework bindings, and real-time physics libraries powering modern 3D websites:
 
-| Milestone | Unlock Target | Free 3D Sites | Free Video Skills | Total Free (MIT) | Status |
+- [Three.js](https://github.com/mrdoob/three.js) — The foundational JavaScript 3D library supporting WebGL2 and WebGPU with the largest ecosystem on the web.
+- [React Three Fiber](https://github.com/pmndrs/react-three-fiber) — Declarative React renderer for Three.js with zero runtime overhead and full React ecosystem compatibility.
+- [Drei](https://github.com/pmndrs/drei) — Essential helper collection for React Three Fiber (camera rigs, environment maps, transmission glass, HTML overlays, text).
+- [uikit](https://github.com/pmndrs/uikit) — Flexbox-based 3D user interfaces rendered natively inside Three.js and React Three Fiber scenes.
+- [TresJS](https://github.com/Tresjs/tres) — Declarative Three.js component framework built natively for Vue 3 and Nuxt.
+- [Threlte](https://github.com/threlte/threlte) — Reactive 3D component framework bringing Three.js and Rapier physics cleanly into Svelte.
+- [Babylon.js](https://github.com/BabylonJS/Babylon.js) — Batteries-included TypeScript WebGL2/WebGPU engine with built-in inspector, PBR pipeline, and node material editor.
+- [PlayCanvas Engine](https://github.com/playcanvas/engine) — Lightweight, production-hardened WebGL2/WebGPU engine engineered for fast initial loads and mobile 60fps.
+- [OGL](https://github.com/oframe/ogl) — Minimal ~30 KB WebGL library with thin abstractions favored by creative agencies for ultra-fast bespoke shader sites.
+- [PixiJS](https://github.com/pixijs/pixijs) — High-throughput 2D WebGL/WebGPU rendering engine ideal for interactive canvases, particle typography, and editorial media.
+- [Spline React Runtime](https://github.com/splinetool/react-spline) — Lightweight runtime for embedding interactive 3D scenes authored visually in Spline.
+- [Rapier Physics](https://github.com/dimforge/rapier) — High-performance deterministic Rust/WASM 3D & 2D physics engine for interactive web scenes.
+- [cannon-es](https://github.com/pmndrs/cannon-es) — Lightweight pure-JavaScript 3D rigid-body physics engine widely paired with Three.js.
+
+---
+
+## Shaders, Scroll & Kinetic Motion
+
+Libraries and handbooks for fluid typography, smooth scroll choreography, custom GLSL/WGSL materials, and 3D asset tooling:
+
+- [GSAP](https://gsap.com) — Industry-standard JavaScript animation engine and `ScrollTrigger` for synchronized 3D camera timelines.
+- [Lenis](https://github.com/darkroomengineering/lenis) — Lightweight smooth-scroll library designed specifically to stay frame-locked with WebGL render loops.
+- [Theatre.js](https://github.com/theatre-js/theatre) — Visual keyframe timeline and motion studio that drives Three.js cameras, lights, and uniforms in-browser.
+- [Postprocessing](https://github.com/pmndrs/postprocessing) — High-performance multi-pass post-processing composer (bloom, DOF, chromatic aberration, SSAO) for Three.js.
+- [Lygia](https://github.com/patriciogonzalezvivo/lygia) — Reusable, granular shader library supporting GLSL, HLSL, WGSL, and Metal for noise, SDFs, and lighting.
+- [Three.js Shading Language (TSL)](https://github.com/mrdoob/three.js/wiki/Three.js-Shading-Language) — Official JavaScript node-based shader language compiling seamlessly to both WebGPU WGSL and WebGL2 GLSL.
+- [Lamina](https://github.com/pmndrs/lamina) — Extensible layer-based shader material system for stacking noise, Fresnel, and lighting effects in Three.js.
+- [gltfjsx](https://github.com/pmndrs/gltfjsx) — CLI that converts `.glb`/`.gltf` models into clean, declarative React Three Fiber JSX components.
+- [glTF-Transform](https://github.com/donmccurdy/glTF-Transform) — Industry-standard CLI and SDK for Draco/Meshopt geometry compression and KTX2 GPU texture optimization.
+- [The Book of Shaders](https://thebookofshaders.com) — Interactive step-by-step handbook to procedural GLSL fragment shaders, noise fields, and signed distance functions.
+- [WebGL2 Fundamentals](https://webglfundamentals.org) — Ground-up engineering guide to how WebGL2 buffers, shaders, matrices, and framebuffers work under the hood.
+- [WebGPU Fundamentals](https://webgpufundamentals.org) — Comprehensive guide to modern WebGPU compute shaders, WGSL, and next-generation browser 3D pipelines.
+- [Three.js Journey](https://threejs-journey.com) — Bruno Simon's flagship curriculum covering Three.js, custom GLSL shaders, R3F, and production optimization.
+
+---
+
+## AI Coding Agent 3D & Video Skills
+
+Open-source MCP servers, agent skill packs, and programmatic video engines built for **Claude Code, Cursor, Codex, Antigravity, and OpenClaw**:
+
+- [Remotion](https://github.com/remotion-dev/remotion) — Create programmatic 1080p/4K MP4 videos using React components and headless rendering.
+- [HyperFrames](https://github.com/heygen-com/hyperframes) — Deterministic HTML-to-video composition engine designed specifically for AI coding agents.
+- [Awesome Claude Video Skills](https://github.com/zhuyansen/awesome-claude-video-skills) — Security-graded index of open-source Claude Code and Codex video-generation skills and benchmarks.
+- [Awesome 3D Skills](https://github.com/zhuyansen/awesome-3d-skills) — Security-graded directory of MCP servers and skills for Blender, Unity, Godot, Unreal, CAD, and Three.js.
+- [BlenderMCP](https://github.com/ahujasid/blender-mcp) — Two-way MCP bridge enabling Claude and AI coding agents to build, light, and script 3D scenes directly inside Blender.
+- [Three.js Resources](https://threejsresources.com) — Community-curated hub of Three.js libraries, shaders, demos, and educational guides.
+- [24fps Agent Skills](https://24fps.dev/skills) — Curated directory of agent skills for motion graphics, product launch videos, and programmatic animation.
+- [motion3d-skills](https://github.com/maomyu/motion3d-skills) — *(Maintainer · Free MIT)* Self-contained offline starter skills (2 HTML-to-MP4 video skills + 1 WebGL2 shader) and thin router to 35 free MIT assets.
+- [motion3d-mcp](https://github.com/maomyu/motion3d-mcp) — *(Maintainer · Free MIT)* Official MCP server for live catalog search and zero-key install of 35 free MIT 3D & video assets (plus 281+ live catalog).
+- [Motion3D Shadcn Registry](https://motion3d.dev/r/registry.json) — *(Maintainer · Free MIT)* Zero-MCP `npx shadcn@latest add` registry serving 9 standalone 60fps 3D/WebGL starter blocks.
+
+---
+
+## Free MIT 3D & Video Starters (Maintainer Showcase)
+
+Curated **permanently free MIT commercial starters** maintained by [Motion3D](https://motion3d.dev) — every demo runs live at 60fps in the browser and installs anonymously with zero login or API key.
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://motion3d.dev/preview/stratum-echo/index.html"><img src="https://motion3d.dev/media/stratum-echo/cover.webp" width="210" alt="Stratum Echo" /></a><br />
+      <b>Stratum Echo</b><br />
+      <sub>Free MIT · Three.js 3D Hero</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://motion3d.dev/preview/dither-tide/index.html"><img src="https://motion3d.dev/media/dither-tide/cover.webp" width="210" alt="Dither Tide" /></a><br />
+      <b>Dither Tide</b><br />
+      <sub>Free MIT · WebGL2 Bayer Shader</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://motion3d.dev/preview/pelagic-glass/index.html"><img src="https://motion3d.dev/media/pelagic-glass/cover.webp" width="210" alt="Pelagic Glass" /></a><br />
+      <b>Pelagic Glass</b><br />
+      <sub>Free MIT · Optical Caustics</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://motion3d.dev/skills/code-diff-devtool-launch/"><img src="https://motion3d.dev/media/skills/code-diff-devtool-launch/cover.webp" width="210" alt="Code Diff Devtool Launch" /></a><br />
+      <b>Code Diff Launch</b><br />
+      <sub>Free MIT · 16:9 Video Skill</sub>
+    </td>
+  </tr>
+</table>
+
+### 9 Free MIT 3D & WebGL Blocks (`npx shadcn@latest add`)
+
+- [Stratum Echo](https://motion3d.dev/preview/stratum-echo/index.html) *(Maintainer · Free MIT)* — Abyssal dark-teal Three.js hero pairing a damped faceted glass crystal core with a live 20fps wireframe sonar card (`Three.js`, `GLSL`).
+- [Dither Tide](https://motion3d.dev/preview/dither-tide/index.html) *(Maintainer · Free MIT)* — Full-screen WebGL2 domain-warped FBM fluid shader quantized through a screen-locked 4×4 Bayer dithering matrix (`WebGL2`, `GLSL`).
+- [Pelagic Glass](https://motion3d.dev/preview/pelagic-glass/index.html) *(Maintainer · Free MIT)* — Seamless 10-second WebGL2 subsurface water caustics and optical refraction shader with spring-damped cursor ripples (`WebGL2`, `GLSL`).
+- [Halftone Swell](https://motion3d.dev/preview/halftone-swell/index.html) *(Maintainer · Free MIT)* — Zero-dependency 45° lithographic halftone fluid wave shader with pointer gravity ripples and light/dark polarity toggle (`WebGL2`, `GLSL`).
+- [Noctis Loom](https://motion3d.dev/preview/noctis-loom/index.html) *(Maintainer · Free MIT)* — Seamless 10-second WebGL2 harmonic silk shader weaving 40 anti-aliased pearlescent filaments across deep obsidian (`WebGL2`, `GLSL`).
+- [Nocturne Veil](https://motion3d.dev/preview/nocturne-veil/index.html) *(Maintainer · Free MIT)* — 35mm analog film-grain aurora mesh shader orbiting four warm Gaussian light fields with zero banding (`WebGL2`, `GLSL`).
+- [Solaia Louvre](https://motion3d.dev/preview/solaia-louvre/index.html) *(Maintainer · Free MIT)* — Tactile architectural louvre dimmer where dragging a ceramic toggle rotates 9 blinds and sweeps atrium sunlight to dusk (`WebGL`, `HTML5`).
+- [Cairn Seal](https://motion3d.dev/preview/cairn-seal/index.html) *(Maintainer · Free MIT)* — Soft-skeuomorphic celadon vault pill control with a 5-stage directional spring state machine and recessed progress sweep (`Vanilla JS`, `CSS3`).
+- [Maren Desk](https://motion3d.dev/preview/maren-desk/index.html) *(Maintainer · Free MIT)* — Swiss minimalist Bento treasury dashboard with warm alabaster surfaces and tactile 2px elevation micro-interactions (`Vanilla JS`, `CSS3`).
+
+### Highlighted Free MIT HTML-to-MP4 Video Skills (6 of 26)
+
+- [Code Diff Devtool Launch](https://motion3d.dev/skills/code-diff-devtool-launch/) *(Maintainer · Free MIT)* — 20s 16:9 architectural developer-tool launch film with floating charcoal terminal, live code-diff morph, and proof cards.
+- [Vertical Velocity Sting](https://motion3d.dev/skills/vertical-velocity-sting/) *(Maintainer · Free MIT)* — 12s 9:16 high-key vertical UI micro-choreography sting for Reels, Shorts, and TikTok with macro card push-ins.
+- [3D Turbine Cutaway & Exploded Hardware](https://motion3d.dev/skills/turbine-cutaway-exploded-view/) *(Maintainer · Free MIT)* — 18s 16:9 technical launch film with coaxial dual-spool shafts and axial exploded hardware choreography.
+- [Acoustic Waveform Reveal](https://motion3d.dev/skills/acoustic-waveform-reveal/) *(Maintainer · Free MIT)* — 20s 16:9 warm-cream and charcoal brand ident pairing a reactive terracotta waveform disc with editorial serif lockups.
+- [Satellite Trilateration Explainer](https://motion3d.dev/skills/satellite-trilateration-explainer/) *(Maintainer · Free MIT)* — 15s 16:9 precision orbital-mechanics explainer built with deterministic Canvas2D vector choreography.
+- [3D Voxel Terrain Wave & Particle Galaxy](https://motion3d.dev/skills/voxel-terrain-galaxy-reel/) *(Maintainer · Free MIT)* — 15s 16:9 procedural motion-craft reel combining voxel terrain shockwaves, orbital rings, and a 3,200-particle galaxy lockup.
+
+> Want to explore all **26 free MIT video skills** or the broader **86+ live 3D showcase catalog**? Browse [motion3d.dev/free](https://motion3d.dev/free/) and [motion3d.dev/skills/free](https://motion3d.dev/skills/free/), or install via `npx skills add maomyu/motion3d-skills` and `claude mcp add motion3d -- npx -y motion3d-mcp`.
+
+---
+
+## Performance, Profiling & Asset Pipelines
+
+Essential tools for keeping real-time WebGL2/WebGPU sites locked at 60fps across desktop and mobile:
+
+- [Spector.js](https://github.com/BabylonJS/Spector.js) — Browser extension and library for capturing single WebGL frames, inspecting draw calls, uniforms, and bound textures.
+- [r3f-perf](https://github.com/utsuboco/r3f-perf) — Real-time performance HUD monitoring GPU time, FPS, shader programs, geometries, and draw calls in React Three Fiber.
+- [stats-gl](https://github.com/RenaudRohlinger/stats-gl) — Lightweight FPS, CPU, and GPU timing monitor supporting both WebGL2 and WebGPU canvases.
+- [KTX-Software](https://github.com/KhronosGroup/KTX-Software) — Official Khronos tooling for creating GPU-compressed KTX2/Basis Universal textures that drastically reduce VRAM usage.
+
+---
+
+## Road to 50+50 Community Unlock Vote
+
+As community adoption grows, we permanently unlock additional MIT-licensed 3D websites and Video Skills at each milestone (`35 / 100` live today):
+
+| Milestone | Star Target | Free 3D Sites | Free Video Skills | Total Free (MIT) | Status |
 |---|---|---:|---:|---:|---|
-| **v1.0 (Live Now)** | Launch Baseline (`86 + 195 = 281` live catalog) | **9** | **26** | **35** (`12.5%`) | **Live** |
-| **Milestone 1** | `300 ★` & `120 + 240` catalog | **15** | **32** | **47** | Upcoming |
-| **Milestone 2** | `1,000 ★` & `200 + 300` catalog | **25** | **40** | **65** | Planned |
-| **Milestone 3** | `2,500 ★` & `350 + 350` catalog | **50** | **50** | **100** | Goal |
+| **Baseline (Live Now)** | Launch (`86 + 195 = 281` live) | **9** | **26** | **35** | **Live** |
+| **Milestone 1** | `300 ★` | **15** | **32** | **47** | Next |
+| **Milestone 2** | `1,000 ★` | **25** | **40** | **65** | Planned |
+| **Milestone 3** | `2,500 ★` | **50** | **50** | **100** | Goal |
 
-Want to vote on which Pro 3D site or Video Skill unlocks next? See [CONTRIBUTING.md](CONTRIBUTING.md).
-
----
-
-## Section 1 — Permanently Free Commercial Starter Pack (35 MIT Assets)
-
-All **35 starter assets** below are permanently free under the **MIT License** for personal and commercial projects—zero credit card, zero API key required.
-
-### 9 Free 3D & WebGL Websites / Blocks
-
-| Title | Category | Tech Stack | Live 60fps Preview | 1-Line Install (Shadcn CLI) |
-|---|---|---|---|---|
-| **Stratum — Abyssal 3D Bathymetric Crystal Hero** | Hero Landing | Three.js, WebGL / GLSL, HTML5 | [Live Demo](https://motion3d.dev/preview/stratum-echo/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/stratum-echo/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `npx shadcn@latest add https://motion3d.dev/r/stratum-echo.json` |
-| **Dither Tide — 4-Color Ordered Dither Fluid Shader** | WebGL Shader | WebGL / GLSL, HTML5 | [Live Demo](https://motion3d.dev/preview/dither-tide/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/dither-tide/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `npx shadcn@latest add https://motion3d.dev/r/dither-tide.json` |
-| **Noctis Loom — Harmonic Silk Ribbon WebGL2 Shader** | WebGL Shader | WebGL / GLSL, HTML5 | [Live Demo](https://motion3d.dev/preview/noctis-loom/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/noctis-loom/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `npx shadcn@latest add https://motion3d.dev/r/noctis-loom.json` |
-| **Nocturne Veil — 35mm Film-Grain Aurora Mesh Shader** | WebGL Shader | WebGL / GLSL, HTML5 | [Live Demo](https://motion3d.dev/preview/nocturne-veil/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/nocturne-veil/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `npx shadcn@latest add https://motion3d.dev/r/nocturne-veil.json` |
-| **Pelagic Glass — Subsurface Caustics WebGL2 Shader** | WebGL Shader | WebGL / GLSL, HTML5 | [Live Demo](https://motion3d.dev/preview/pelagic-glass/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/pelagic-glass/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `npx shadcn@latest add https://motion3d.dev/r/pelagic-glass.json` |
-| **Swell Optics — Halftone Swell 45° Fluid WebGL2 Shader** | WebGL Shader | WebGL / GLSL, HTML5 | [Live Demo](https://motion3d.dev/preview/halftone-swell/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/halftone-swell/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `npx shadcn@latest add https://motion3d.dev/r/halftone-swell.json` |
-| **Cairn — Tactile Celadon Vault Seal Pill** | Interactive UI | Vanilla JS / CSS3, HTML5 | [Live Demo](https://motion3d.dev/preview/cairn-seal/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/cairn-seal/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `npx shadcn@latest add https://motion3d.dev/r/cairn-seal.json` |
-| **Maren — Architectural Practice Treasury Desk** | Interactive UI | Vanilla JS / CSS3, HTML5 | [Live Demo](https://motion3d.dev/preview/maren-desk/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/maren-desk/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `npx shadcn@latest add https://motion3d.dev/r/maren-desk.json` |
-| **Solaia — Architectural Louvre Dimmer** | Interactive UI | WebGL / GLSL, HTML5 | [Live Demo](https://motion3d.dev/preview/solaia-louvre/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/solaia-louvre/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `npx shadcn@latest add https://motion3d.dev/r/solaia-louvre.json` |
-
-### 26 Free Visual Video Agent Skills
-
-Browse all 26 free video skills with interactive previews at [motion3d.dev/skills/free](https://motion3d.dev/skills/free/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch). Install any skill anonymously via `motion3d-mcp`:
-
-| Skill Name | Category | Aspect & Duration | Details & Preview | 1-Line MCP Install |
-|---|---|---|---|---|
-| **Acoustic Waveform Reveal** | Brand Ident | `16:9` · `20s` | [View Skill](https://motion3d.dev/skills/acoustic-waveform-reveal/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="acoustic-waveform-reveal", type="skill")` |
-| **Editorial Offset Poster Brand Ident** | Brand Ident | `16:9` · `14s` | [View Skill](https://motion3d.dev/skills/editorial-offset-poster-ident/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="editorial-offset-poster-ident", type="skill")` |
-| **Kinetic Stretch Variable Type Ident** | Brand Ident | `16:9` · `12s` | [View Skill](https://motion3d.dev/skills/kinetic-stretch-type-ident/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="kinetic-stretch-type-ident", type="skill")` |
-| **Liquid Mercury Logo Reveal** | Brand Ident | `16:9` · `8s` | [View Skill](https://motion3d.dev/skills/liquid-mercury-logo-reveal/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="liquid-mercury-logo-reveal", type="skill")` |
-| **Orbital Particle Ring Brand Sting** | Brand Ident | `16:9` · `8s` | [View Skill](https://motion3d.dev/skills/orbital-particle-ring-sting/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="orbital-particle-ring-sting", type="skill")` |
-| **Pendulum Harmonograph Crest Brand Ident** | Brand Ident | `16:9` · `14s` | [View Skill](https://motion3d.dev/skills/pendulum-harmonograph-crest-ident/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="pendulum-harmonograph-crest-ident", type="skill")` |
-| **Searchlight Cinema Studio Ident** | Brand Ident | `16:9` · `12s` | [View Skill](https://motion3d.dev/skills/searchlight-cinema-studio-ident/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="searchlight-cinema-studio-ident", type="skill")` |
-| **Editorial Chalk Card & Metaphor Explainer** | Explainer | `16:9` · `16s` | [View Skill](https://motion3d.dev/skills/editorial-chalk-card-explainer/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="editorial-chalk-card-explainer", type="skill")` |
-| **Satellite Atomic Clock & Trilateration Explainer** | Explainer | `16:9` · `15s` | [View Skill](https://motion3d.dev/skills/satellite-trilateration-explainer/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="satellite-trilateration-explainer", type="skill")` |
-| **Editorial URL-to-Metric Cross-Device Explainer** | Explainer | `16:9` · `14s` | [View Skill](https://motion3d.dev/skills/url-headline-metric-explainer/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="url-headline-metric-explainer", type="skill")` |
-| **3D Turbine Cutaway & Exploded Hardware** | Launch Film | `16:9` · `18s` | [View Skill](https://motion3d.dev/skills/turbine-cutaway-exploded-view/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="turbine-cutaway-exploded-view", type="skill")` |
-| **Halftone Dots Kinetic Print Loop** | Motion Craft | `16:9` · `12s` | [View Skill](https://motion3d.dev/skills/halftone-dots-kinetic-loop/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="halftone-dots-kinetic-loop", type="skill")` |
-| **Halftone Vinyl Turntable Acoustic Loop** | Motion Craft | `16:9` · `12s` | [View Skill](https://motion3d.dev/skills/halftone-vinyl-turntable-loop/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="halftone-vinyl-turntable-loop", type="skill")` |
-| **Retro Pixel & Arcade Terminal Promo** | Motion Craft | `16:9` · `18s` | [View Skill](https://motion3d.dev/skills/retro-pixel-arcade-promo/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="retro-pixel-arcade-promo", type="skill")` |
-| **3D Voxel Terrain Wave & Particle Galaxy** | Motion Craft | `16:9` · `15s` | [View Skill](https://motion3d.dev/skills/voxel-terrain-galaxy-reel/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="voxel-terrain-galaxy-reel", type="skill")` |
-| **Explainer Chapter Opener Atomic Pack** | Shot Pack | `16:9` · `18s` | [View Skill](https://motion3d.dev/skills/explainer-chapter-opener-pack/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="explainer-chapter-opener-pack", type="skill")` |
-| **Explainer Kinetic Cards & Checklist Shot Pack** | Shot Pack | `16:9` · `20s` | [View Skill](https://motion3d.dev/skills/explainer-kinetic-cards-pack/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="explainer-kinetic-cards-pack", type="skill")` |
-| **Explainer Seam Transition Atomic Pack** | Shot Pack | `16:9` · `14s` | [View Skill](https://motion3d.dev/skills/explainer-seam-transition-pack/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="explainer-seam-transition-pack", type="skill")` |
-| **Launch Prompt & Command Shot Pack** | Shot Pack | `16:9` · `18s` | [View Skill](https://motion3d.dev/skills/launch-prompt-command-pack/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="launch-prompt-command-pack", type="skill")` |
-| **Vertical Burst Statement Reel** | Social Short | `9:16` · `12s` | [View Skill](https://motion3d.dev/skills/vertical-burst-statement-reel/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="vertical-burst-statement-reel", type="skill")` |
-| **Vertical SaaS Chart Upgrade & VS Reel** | Social Short | `9:16` · `16s` | [View Skill](https://motion3d.dev/skills/vertical-chart-comparison-reel/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="vertical-chart-comparison-reel", type="skill")` |
-| **Vertical Midnight Habit App Spotlight** | Social Short | `9:16` · `15s` | [View Skill](https://motion3d.dev/skills/vertical-midnight-app-spotlight/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="vertical-midnight-app-spotlight", type="skill")` |
-| **Vertical Dark-Gold Stat Manifesto Reel** | Social Short | `9:16` · `15s` | [View Skill](https://motion3d.dev/skills/vertical-stat-manifesto-reel/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="vertical-stat-manifesto-reel", type="skill")` |
-| **Vertical Topic Tag Burst Reel** | Social Short | `9:16` · `12s` | [View Skill](https://motion3d.dev/skills/vertical-topic-tag-burst-reel/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="vertical-topic-tag-burst-reel", type="skill")` |
-| **Vertical Velocity Sting** | Social Short | `9:16` · `12s` | [View Skill](https://motion3d.dev/skills/vertical-velocity-sting/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="vertical-velocity-sting", type="skill")` |
-| **Code Diff Devtool Launch** | UI Demo | `16:9` · `20s` | [View Skill](https://motion3d.dev/skills/code-diff-devtool-launch/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) | `install_motion3d_asset(slug="code-diff-devtool-launch", type="skill")` |
+Vote on which works unlock next in the pinned issue: **[#1 Road to 50+50 Unlock Vote](https://github.com/maomyu/awesome-3d-ai-websites/issues/1)**.
 
 ---
 
-## Section 2 — Curated Live 3D & WebGL Showcase Directory (86 Sites)
+## 中文速览
 
-Every entry below links to a **real, original 60fps live interactive demo** on [motion3d.dev](https://motion3d.dev/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch). Items tagged `MIT Free` install anonymously with zero login; Pro catalog entries are browsable live and installable via `motion3d-mcp`.
+**`awesome-3d-ai-websites`** 是一份面向 3D Web 开发者与 AI 编程智能体（Claude Code、Cursor、Codex、Antigravity、OpenClaw）的社区精选清单：
 
-### Full Commercial Websites (26)
-
-Complete multi-section 3D/WebGL brand storefronts, flagship product narratives, and scroll-choreographed architectures.
-
-| Site | Description | Tech Stack | Links |
-|---|---|---|---|
-| **Albaia — Coastal Architectural Objects 3D Pavilion** | Sunlit Mediterranean open-air octagonal 3D stucco pavilion boutique featuring spline camera flight across 4 curated object rooms, draggable brass… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/albaia/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/albaia/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Alder Private — Birch Treasury 3D Private Wealth Site** | Nordic quiet-luxury 3D private wealth full website featuring twin Three.js moss-blooming granite boulders, a brushed anodized-bronze wealth card… | Three.js, WebGL / GLSL, GSAP, Lenis, HTML5 | [Live 60fps](https://motion3d.dev/preview/birch-treasury/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/birch-treasury/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Brim — Cold-Steeped Sparkling Tonic 3D Storefront** | Interactive 3D cold-steeped sparkling tonic storefront combining a draggable WebGL brushed-aluminum can, 160-column shallow-water wave physics, a live… | Three.js, HTML5 | [Live 60fps](https://motion3d.dev/preview/brim/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/brim/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Bréva — Alpine Botanical Extrait Flagship Store** | Luxury Swiss Alpine botanical extrait flagship storefront blending sunlit medium-format optical rack-focus transitions, a 3D elliptical perfume bottle… | GSAP, Lenis, HTML5 | [Live 60fps](https://motion3d.dev/preview/breva/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/breva/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Caldera — Cast-Iron & Cinnabar Ritual Vessels** | Nocturnal chiaroscuro flagship for architectural cast-iron & cinnabar lacquer ritual vessels — uniting scroll-scrubbed macro photography, pinned… | Three.js, WebGL / GLSL, GSAP, Lenis, HTML5 | [Live 60fps](https://motion3d.dev/preview/caldera-foundry/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/caldera-foundry/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Caldern — 3D Depth Runway Lookbook Storefront** | Single-viewport quiet-luxury fashion flagship uniting a warm plaster 6-slot 3D depth runway carousel with a synchronized shoppable left product rail… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/caldern/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/caldern/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Cyclorama Pavilion — 360° 3D Rotunda Digital Gallery** | Architectural 360° cylindrical 3D digital gallery full website descending from an overhead concentric screen well to eye-level rotunda floor — letting… | Three.js, WebGL / GLSL, GSAP, HTML5 | [Live 60fps](https://motion3d.dev/preview/cyclorama-hall/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/cyclorama-hall/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Farorbit — Neptune Deep-Space Observatory** | Deep-space astronomical observatory flagship driven by five continuous scroll-choreographed WebGL camera acts around a physically shaded 3D Neptune… | Three.js, WebGL / GLSL, Lenis, HTML5 | [Live 60fps](https://motion3d.dev/preview/farorbit/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/farorbit/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **GAUGE — Electrified Rail Corridor LiDAR Website** | Industrial dark-mode LiDAR metrology flagship powered by a real-time Three.js electrified rail-corridor point cloud, frosted obsidian glass modules… | Three.js, WebGL / GLSL, Lenis, HTML5 | [Live 60fps](https://motion3d.dev/preview/gauge-lidar/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/gauge-lidar/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Halden Optik — Vienna Bespoke Optical Instruments** | Vienna bespoke apochromatic optical instruments flagship uniting a 240-frame scroll-scrubbed 3D exploded fluorite lens stage, an asymmetric alabaster… | Three.js, GSAP, Lenis, HTML5 | [Live 60fps](https://motion3d.dev/preview/halden-optik/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/halden-optik/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Heliomesh — Photonic Stream Compute AI Flagship** | Dark obsidian AI photonic stream-compute flagship website uniting a real-time WebGL molten-amber volumetric light beam, isometric 3D wireframe compute… | WebGL / GLSL, Lenis, HTML5 | [Live 60fps](https://motion3d.dev/preview/heliomesh/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/heliomesh/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Helion Atlas — Celestial Cartography & Starfield Site** | Dark quiet-luxury astronomy observatory & horology flagship floating above 90,000 Keplerian differential-velocity orbital particles with scroll-driven… | Three.js, WebGL / GLSL, Lenis, HTML5 | [Live 60fps](https://motion3d.dev/preview/helion-atlas/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/helion-atlas/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Kadenz M1 — X-Ray 3D Spatial Acoustic Hardware** | Zero-video, pure-WebGL Swiss spatial acoustic hardware flagship featuring a custom translucent X-Ray frosted glass shader and a 62-component 3-axis… | Three.js, WebGL / GLSL, Lenis, HTML5 | [Live 60fps](https://motion3d.dev/preview/kadenz-m1/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/kadenz-m1/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **KAEN — Charcoal-Roasted Tea Atelier Storefront** | Dark-studio charcoal-roasted tea DTC flagship featuring a pouring tea-splash hero, breakout 3D signature cup menu cards, a scroll-rotating Three.js… | Three.js, GSAP, Lenis, HTML5 | [Live 60fps](https://motion3d.dev/preview/kaen-tea/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/kaen-tea/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Manta Lattice — Volumetric Point-Cloud Metamaterial Site** | Four-act dark scroll-choreographed 3D additive-manufacturing flagship powered by a 160,000-point volumetric acoustic-field manta sculpture, concentric… | Three.js, WebGL / GLSL, Lenis, HTML5 | [Live 60fps](https://motion3d.dev/preview/manta-lattice/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/manta-lattice/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Meridian Grid — Interactive Optical Wavelength Flagship** | Dark optical-wavelength infrastructure flagship powered by 150 real-time glowing fiber strands that physically collide with DOM feature cards, thread… | Lenis, HTML5 | [Live 60fps](https://motion3d.dev/preview/meridian-grid/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/meridian-grid/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Mochi Table — Tactile 3D Confection Physics Store** | Pure-white ceramic studio 3D soft-body wagashi & artisanal confection physics playground supporting elastic dragging, real-time arbitrary-plane 3D… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/mochi-table/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/mochi-table/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Nordvale — Swiss Private Treasury & Neo-Banking UI** | Swiss-minimalist alabaster private-treasury & neobank workspace uniting a floating obsidian icon rail, periwinkle virtual card widget, interactive… | Vanilla JS / CSS3, HTML5 | [Live 60fps](https://motion3d.dev/preview/nordvale/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/nordvale/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **OVERPASS — Interactive 2.5D Queue Storefront** | Single-viewport Osaka rainwear drop flagship structured around a draggable 2.5D depth customer queue, a tactile LED dot-matrix serving board… | Vanilla JS / CSS3, HTML5 | [Live 60fps](https://motion3d.dev/preview/overpass-queue/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/overpass-queue/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Pluvia Observatory — 3D Rain-Instrument Weather Station** | Atmospheric 3D highland cloud-forest weather observatory full website featuring 5 morphing Three.js rain instruments (Canopy Collector, Mist Harp… | Three.js, WebGL / GLSL, GSAP, Lenis, HTML5 | [Live 60fps](https://motion3d.dev/preview/pluvia-station/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/pluvia-station/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Solera — Architectural Glass & Ceramics Flagship** | Pop-architectural color-blocked flagship e-commerce website featuring 13 choreographed sections: 280vh sticky zoom hero, WebGL dark silk waves, orbital… | Three.js, WebGL / GLSL, GSAP, Lenis, HTML5 | [Live 60fps](https://motion3d.dev/preview/solera/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/solera/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **SONALITH — Spatial Sound & Generative Acoustic Website** | Flagship dark spatial-audio & AI acoustic architecture website featuring a procedural WebGL iridescent nautilus wireframe sculpture, scroll-driven… | Three.js, WebGL / GLSL, GSAP, Lenis, HTML5 | [Live 60fps](https://motion3d.dev/preview/sonalith/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/sonalith/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **The Quiet Tide — 3D Interactive Paper-Cut Book Site** | Sun-dappled 3D interactive clothbound editorial book website ('The Quiet Tide') featuring realistic bent-page turning physics, dynamic cast shadows… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/quiet-tide/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/quiet-tide/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **VORN — Carbon Helmetry & Refractive Material Lab** | Nocturnal industrial flagship for autoclave carbon helmetry uniting a WebGL pixel-grid liquid-quartz mold peel on scroll, 4 refractive shell finishes… | Three.js, WebGL / GLSL, GSAP, Lenis, HTML5 | [Live 60fps](https://motion3d.dev/preview/vorn-helmet/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/vorn-helmet/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Wavefront Spectra — 3D Dichroic Optical Visor Flagship** | Flagship 3D spatial optical hardware showcase transitioning from a high-key white studio portrait visor-pull through a dramatic eclipse silhouette into… | Three.js, WebGL / GLSL, Lenis, HTML5 | [Live 60fps](https://motion3d.dev/preview/wavefront-spectra/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/wavefront-spectra/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Tilia — Bespoke Botanical Perfumery Atelier** | Parisian bespoke botanical perfumery flagship pairing a minimalist clinical-editorial olfactory scan HUD with a sticky arch-framed method stepper and a… | Lenis, HTML5 | [Live 60fps](https://motion3d.dev/preview/tilia-atelier/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/tilia-atelier/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-
-### Interactive Hero Landings (24)
-
-Single-viewport 60fps 3D product reveals, kinetic typography stages, and interactive WebGL opening sections.
-
-| Site | Description | Tech Stack | Links |
-|---|---|---|---|
-| **Stratum — Abyssal 3D Bathymetric Crystal Hero** `MIT Free` | Single-viewport abyssal dark-teal 3D hero pairing an exponentially damped dual-material faceted glass crystal core over a 4-quadrant hairline crosshair… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/stratum-echo/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/stratum-echo/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Boreal — Cryogenic Photonic Core 3D Blast-Door Hero** | Scroll-scrubbed 3D sci-fi cryogenic photonic supercomputer hero — zooming down a crimson armored corridor with gravity-dropping 3D serif typography… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/boreal-core/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/boreal-core/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Bronze Vault — 160K Point-Cloud Museum Exhibition** | Nocturnal museum 3D point-cloud hero rendering a 160,000-particle classical bronze bust lit by warm lantern & cool moonlight rims — supporting elastic… | Three.js, WebGL / GLSL, Lenis, HTML5 | [Live 60fps](https://motion3d.dev/preview/bronze-vault/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/bronze-vault/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Halcyone — Antwerp Chiaroscuro Editorial Edition** | Single-screen independent literary & maritime print edition hero uniting Flemish baroque chiaroscuro oil art with live WebGL silk displacement and… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/halcyone/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/halcyone/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **KOYA — Alpine Hinoki Extrait 3D Showcase** | Zero-video, pure Three.js Kyoto alpine hinoki extrait 3D scroll showcase — unfolding celadon lotus petals, levitating a brushed bronze cap, spraying an… | Three.js, WebGL / GLSL, Lenis, HTML5 | [Live 60fps](https://motion3d.dev/preview/koya-extrait/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/koya-extrait/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Linden Basin — Interactive Shallow-Water Koi Pond Hero** | Top-down interactive jade spring & koi-pond WebGL hero blending real-time shallow-water wave-equation ripples, darting finned koi fish, floating… | WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/linden-basin/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/linden-basin/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Strixo — Bram the Unblinking Tufted Owlet Hero** | Studio-lit real-time 3D gaze-tracking hero showcasing Bram, an ultra-serious tufted owlet whose eyes and head lock onto the cursor over a crimson… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/strixo/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/strixo/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Takt Deck — 3D Tactile Macropad Hardware** | Zero-video, pure Three.js interactive CNC-aluminum 7-key & rotary-dial tactile hardware launch hero combining spring key-travel physics, procedural Web… | Three.js, HTML5 | [Live 60fps](https://motion3d.dev/preview/takt-deck/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/takt-deck/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Torus — Autonomous Grid Dispatch & Dot-Matrix Hero** | Obsidian single-viewport hero unifying a real-time amber LED dot-matrix plasma torus reflection, live grid dispatch telemetry, and a full-width cursor… | WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/torus/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/torus/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Trampane — Interactive Rainy Glass & Fog-Wipe Hero** | Cinematic rainy-window WebGL2 hero ('Last Tram Home') pairing interactive finger/cursor fog-wiping, realistic stick-slip refractive raindrops… | WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/trampane/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/trampane/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Valsera — High-Alpine Lake Sanctuary** | Serene high-alpine lake sanctuary hero built with 5-layer 2.5D gouache parallax depth, true foreground branch occlusion over a drifting wooden skiff… | Vanilla JS / CSS3, HTML5 | [Live 60fps](https://motion3d.dev/preview/valsera/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/valsera/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Vellum Void — Dissolving Marble Sculpture & Terminal Hero** | Pure-black editorial hero for an independent night reading salon uniting a 4-layer WebGL2 cracked-marble scholar relief, 1-bit darkroom stipple… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/vellum-void/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/vellum-void/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Veralis Editions — Swiss Curated Gallery Bento Hero** | Swiss-curated minimalist alabaster & rose-coral gallery bento hero uniting subtle contour-line framing, vibrant gradient feature cards, floating 3D… | Three.js, HTML5 | [Live 60fps](https://motion3d.dev/preview/veralis-editions/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/veralis-editions/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Vespera Monograph — Point-Cloud Bust Editorial Hero** | High-contrast monochrome editorial portfolio hero pairing oversized Swiss-serif masthead typography with a real-time WebGL point-cloud sculptural bust… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/stipple-atelier/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/stipple-atelier/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Cairn — Sculpted Voxel Habitats & Living Landscapes** | 100vh immersive hero showcasing a cinematically lit 3D micro-voxel botanical highland canyon beneath mixed roman/italic editorial serif typography… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/cairn-voxel/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/cairn-voxel/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Calyx — Cloud-Forest Hibiscus Elixir Hero** | Nocturnal chiaroscuro botanical beverage hero built with 6-layer 2.5D parallax depth: scrolling releases a leaf-tip dewdrop, lifts and tilts a glowing… | Lenis, HTML5 | [Live 60fps](https://motion3d.dev/preview/calyx-elixir/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/calyx-elixir/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Oriole — Predictive Grid Intelligence Hero** | Cinematic natural-light SaaS hero where a golden oriole glides into four true foreground occlusion layers, revealing serif editorial copy, folder-tab… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/oriole-grid/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/oriole-grid/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Oruka — Interactive 3D Pleated Washi Lighting** | Pure Three.js editorial hero for hand-pleated Japanese kozo paper lamps where pressing and holding the central button smoothly unfolds surrounding 3D… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/oruka-washi/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/oruka-washi/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Solaya — Cold-Pressed Coastal Coconut Hero** | High-saturation sunlit coastal coconut DTC hero uniting giant 3D puffy milk-white display typography, floating chilled glass carafes, dynamic pouring… | Three.js, GSAP, HTML5 | [Live 60fps](https://motion3d.dev/preview/solaya-coco/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/solaya-coco/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Solvane — Cloudline Architectural Sanctuaries** | Scroll-driven architectural portal hero flying the camera through a monumental basalt-and-brass gateway suspended above a golden-hour cloud inversion… | Three.js, WebGL / GLSL, GSAP, Lenis, HTML5 | [Live 60fps](https://motion3d.dev/preview/solvane/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/solvane/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Sorrel — Interactive 3D Tactile Craft Studio** | Studio-mist tactile craft hero featuring a standing 3D plush companion that turns its head to follow the pointer, paired with high-contrast editorial… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/sorrel/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/sorrel/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Tephra — Volcanic Thermal Storage Sanctuary** | Nordic romanticist living-illustration landing page pairing a cool mist sky and live thermal storage telemetry with a basalt geothermal valley animated… | WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/tephra/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/tephra/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Tilo — Pine-Meadow Timber Retreat Hero** | Pixar-lit morning woodland hero centered on an original 3D pine-meadow dormouse character whose head, eyes, and ears track the pointer amid volumetric… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/tilo/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/tilo/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Varden — Deep-Work & Acoustic Focus Studio** | Polar-night dual-tone hero ('cool emerald aurora × warm amber lightbar') crafted with asymmetric calm-left / living-right composition for a deep-work… | Three.js, WebGL / GLSL, GSAP, HTML5 | [Live 60fps](https://motion3d.dev/preview/varden/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/varden/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-
-### Tactile Interactive UI & Hardware (20)
-
-Physics-driven micro-interactions, soft-skeuomorphic controls, architectural dashboards, and tactile 3D objects.
-
-| Site | Description | Tech Stack | Links |
-|---|---|---|---|
-| **Cairn — Tactile Celadon Vault Seal Pill** `MIT Free` | Tactile celadon-ceramic soft-skeuomorphic pill control featuring a 5-stage directional spring state machine, non-linear recessed progress sweep, and… | Vanilla JS / CSS3, HTML5 | [Live 60fps](https://motion3d.dev/preview/cairn-seal/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/cairn-seal/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Maren — Architectural Practice Treasury Desk** `MIT Free` | Swiss minimalist Bento treasury dashboard for architectural practices, pairing warm alabaster floating surfaces, restrained signal-vermilion accents… | Vanilla JS / CSS3, HTML5 | [Live 60fps](https://motion3d.dev/preview/maren-desk/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/maren-desk/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Solaia — Architectural Louvre Dimmer** `MIT Free` | Minimal architectural louvre dimmer embedded in a warm plaster wall: click or continuously drag the ceramic toggle to rotate 9 mini blinds, sweep… | WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/solaia-louvre/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/solaia-louvre/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Arc Folio — 3D Spatial Card Arc & Physics Archive UI** | Tactile espresso-dark creative portfolio platform opening with a 10-card 3D spatial curved fan (drag orbit, magnetic hover push, Arc/Grid/Stack live… | Three.js, HTML5 | [Live 60fps](https://motion3d.dev/preview/arc-folio/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/arc-folio/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Atlas Relay — Ceramic 3D Dotted Telemetry Globe** | Museum-grade minimalist ceramic-white 3D dotted telemetry globe in Three.js featuring crisp graphite dot-matrix continents, animated vermilion… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/atlas-relay/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/atlas-relay/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **datum — Vellum & Cyanotype Architectural Drafting UI** | Interactive architectural drafting studio pairing bidirectional CAD floorplan room inspection, continuous real-time solar shadow casting, and a… | Vanilla JS / CSS3, HTML5 | [Live 60fps](https://motion3d.dev/preview/datum-marlow/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/datum-marlow/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **DETENT — 3D Tactile Mechanical Keycap Deck** | Braun-inspired tactile 3D mechanical keycap row built in Three.js — featuring warm ivory & signal-coral PBT keycaps, underdamped spring switch physics… | Three.js, HTML5 | [Live 60fps](https://motion3d.dev/preview/detent-deck/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/detent-deck/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Firn Dome — Interactive 3D Glass Snow Globe** | Enchanting interactive 3D glass snow globe in Three.js housing a warmly illuminated miniature alpine observatory cabin and basalt peaks — supporting… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/firn-dome/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/firn-dome/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Korvik C-09 — Interactive 3D Exploded Chronometer UI** | Industrial studio 9-layer coaxial 3D exploded optical lens & chronometer assembly built in Three.js — featuring hydraulically damped scroll… | Three.js, HTML5 | [Live 60fps](https://motion3d.dev/preview/korvik-c09/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/korvik-c09/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **ORVEN — Liquid Chrome 3D Emblem & Mirror Stage** | Sculptural 3D mirror-polished liquid-chrome interlocking brand emblem floating over a reflective obsidian studio floor in Three.js with glacier-cyan… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/orven-crest/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/orven-crest/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Particle Loom — 36K Particle-Cloud Switch, Dial & Fader** | Dark tactile UI lab where 36,000 luminous GPU particles organically explode and morph between a Switch, Rotary Dial, and Linear Fader with spring… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/particle-loom/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/particle-loom/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Solstice Prism — 3D Holographic Foil Collector Card** | Interactive 3D holographic metallic foil collector card combining a custom WebGL thin-film diffraction grating shader, critically damped pointer tilt… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/solstice-prism/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/solstice-prism/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Carillon — Toile de Jouy Living-Engraving Footer** | 18th-century crimson Toile de Jouy copperplate engraving reimagined as a living full-screen editorial footer with undulating river swells, gliding… | WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/carillon-toile/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/carillon-toile/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Kestrel — Precision Commerce Telemetry Dashboard** | Swiss-precision single-viewport SaaS commerce analytics dashboard pairing a signature cobalt gradient hero KPI card with corner-bloom hover lighting, a… | Vanilla JS / CSS3, HTML5 | [Live 60fps](https://motion3d.dev/preview/kestrel-pulse/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/kestrel-pulse/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Koda — Architectural 3D Vinyl Archive** | Museum-grade architectural 3D circular vinyl record archive combining a stroboscopic mechanical platter shelf, 16 original radial sleeve spines… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/koda-vinyl/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/koda-vinyl/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Loom Ledger — Daylight Treasury Bento Console UI** | Ultra-crisp daylight fintech treasury & operations Bento console uniting a levitating Canvas2D crystalline tier prism, interactive chartreuse… | Three.js, HTML5 | [Live 60fps](https://motion3d.dev/preview/metric-loom/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/metric-loom/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Maris — Tactile Hospitality Operations Console** | Warm ceramic-white hospitality operations bento console combining a 900ms 3D sonar pulse sphere, spring-overshoot avatar wave stack, matte… | Vanilla JS / CSS3, HTML5 | [Live 60fps](https://motion3d.dev/preview/maris-ops/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/maris-ops/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Solva — Obsidian Multi-Card Treasury Vault Console** | Obsidian dark-mode fintech treasury & multi-card vault console featuring an acid-lime hero liquidity card, 3-tier parallax virtual card stack… | Vanilla JS / CSS3, HTML5 | [Live 60fps](https://motion3d.dev/preview/solva-vault/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/solva-vault/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Vela — Twilight Lagoon Live Edge Routing** | Full-screen interactive infrastructure footer pairing live global edge-routing latency telemetry with a poetic twilight lagoon reflection canvas and… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/vela-edge/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/vela-edge/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Vernant — Calibre V-09 Hand-Wound Horology** | Single-viewport museum-grade independent horology showcase featuring an interactive press-and-hold manual-wind crown, live 28,800 vph beating… | Three.js, HTML5 | [Live 60fps](https://motion3d.dev/preview/vernant-calibre/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/vernant-calibre/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-
-### WebGL2 & GLSL Shaders (16)
-
-Seamless procedural GLSL fragment shaders, optical caustics, ordered dithering, and audio/cursor-reactive canvases.
-
-| Site | Description | Tech Stack | Links |
-|---|---|---|---|
-| **Dither Tide — 4-Color Ordered Dither Fluid Shader** `MIT Free` | Seamless full-screen WebGL generative art background combining two-stage domain-warped fluid FBM noise with a screen-locked 4×4 Bayer ordered dithering… | WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/dither-tide/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/dither-tide/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Noctis Loom — Harmonic Silk Ribbon WebGL2 Shader** `MIT Free` | Seamless 10-second WebGL2 harmonic silk-wave shader weaving 40 anti-aliased pearlescent violet-to-amber micro-filaments diagonally across deep obsidian… | WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/noctis-loom/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/noctis-loom/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Nocturne Veil — 35mm Film-Grain Aurora Mesh Shader** `MIT Free` | Seamless 12.0-second WebGL2 35mm film-grain aurora mesh shader orbiting four warm apricot, rose, violet, and pearl Gaussian light-fields across deep… | WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/nocturne-veil/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/nocturne-veil/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Pelagic Glass — Subsurface Caustics WebGL2 Shader** `MIT Free` | Seamless 10.000-second closed-orbit WebGL2 optical refraction & subsurface water caustics shader featuring two-stage domain-warped liquid ridges… | WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/pelagic-glass/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/pelagic-glass/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Swell Optics — Halftone Swell 45° Fluid WebGL2 Shader** `MIT Free` | Free zero-dependency WebGL2 45° archival halftone fluid shader rendering a 10.000s closed-orbit laminar monochrome wave across warm rag paper with… | WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/halftone-swell/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/halftone-swell/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Chroma Nocturne — Iridescent Liquid Obsidian WebGL Orb** | Fullscreen WebGL2 liquid-obsidian iridescent orb driven by 10-second seamless 4D periodic noise morphing, split-normal specular lobes, thin-film… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/chroma-nocturne/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/chroma-nocturne/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Helios Lattice — Radial Moiré Interferometry Shader** | Seamless 10-second dual-offset concentric-ring Moiré interferometry WebGL2 shader producing razor-sharp 6-lobe to 8-lobe molten amber & deep indigo… | WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/helios-lattice/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/helios-lattice/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Helios Matrix — Amber Raster Phosphor ASCII WebGL2 Shader** | Single-pass WebGL2 11-tier 5×5 bitmap ASCII phosphor luminance shader quantifying double-domain-warped 10s fluid clouds into razor-sharp glowing amber… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/amber-raster/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/amber-raster/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Kilnweave — Thermal Truchet Wave WebGL2 Shader** | Seamless 8-second WebGL2 thermal Truchet maze shader combining a crisp 16×9 quantized interlocking arc grid with diagonal blackbody heat-wave domain… | WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/kilnweave/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/kilnweave/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Kurokawa Gyre — Chromatic Liquid Vortex WebGL2 Shader** | Seamless 12.000-second WebGL2 chromatic vortex shader swirling nocturnal cobalt, electric violet, molten vermilion, and warm ivory through a 114°… | WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/kurokawa-gyre/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/kurokawa-gyre/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Vespera Chrome — Liquid Cobalt Specular WebGL2 Shader** | Seamless 10-second WebGL2 liquid-alloy specular optical field rendering studio-lit cobalt-and-pewter liquid chrome ripples, drifting star-caustic… | WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/vespera-chrome/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/vespera-chrome/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Aethelis Spiral — 100K Starfield 3D Spiral Galaxy** | Interactive 100,000-star 3D dual-arm logarithmic spiral galaxy built in Three.js & custom GLSL with warm blackbody galactic core, cool azure spiral… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/aethelis-spiral/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/aethelis-spiral/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Helia Conduits — Velvet 3D Spectral Tube Shader** | Seamless 10-second WebGL2 sculptural 3D ribbon shader rendering three phase-offset velvety spectral conduits gliding gracefully across deep obsidian… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/helia-conduits/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/helia-conduits/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Isoline Forge — Topographic Contour WebGL2 Shader** | Pure WebGL2 real-time topographic contour shader carving luminous volcanic-vermilion index isolines and graphite hairlines across matte obsidian… | Three.js, WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/isoline-forge/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/isoline-forge/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Tessera Noctis — Refracted Voronoi Crystal WebGL2 Shader** | Seamless 10-second frosted Voronoi crystal refraction WebGL2 shader where beveled cellular facets crawl over drifting incandescent coral cores and… | WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/tessera-noctis/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/tessera-noctis/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Verdigris Drift — P31 Phosphor ASCII Fluid Shader** | Seamless 10-second P31 phosphor-green CRT ASCII fluid shader combining a handcrafted 12×12 character-ROM glyph atlas, two-stage domain-warped FBM… | WebGL / GLSL, HTML5 | [Live 60fps](https://motion3d.dev/preview/verdigris-drift/index.html?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Details](https://motion3d.dev/works/verdigris-drift/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
+- **精选全球顶级 3D/WebGL 交互标杆与开源生态**：完整收录 Bruno Simon、Lusion、Active Theory、Igloo Inc.、Codrops、Shadertoy、Three.js、React Three Fiber、Drei、TresJS、OGL、GSAP、Lenis、Lygia、Remotion、HyperFrames、BlenderMCP 等 48+ 社区高星项目与性能剖析工具。
+- **附带维护方（[Motion3D](https://motion3d.dev/zh/)）永久免费 MIT 起步包**：所有 9 款免费 3D/WebGL 区块均支持实时 60fps 预览与 `npx shadcn@latest add` 一键安装，另含 26 款免费 HTML-to-MP4 视频技能（通过 [`motion3d-skills`](https://github.com/maomyu/motion3d-skills) 与 [`motion3d-mcp`](https://github.com/maomyu/motion3d-mcp) 零 Key 安装）。
+- **欢迎提交 PR 与社区投票**：欢迎补充优质 3D 开源网站/工具（见 [CONTRIBUTING.md](CONTRIBUTING.md)），也欢迎到置顶 [Issue #1](https://github.com/maomyu/awesome-3d-ai-websites/issues/1) 为下一批 MIT 免费解锁作品投票。
 
 ---
 
-## Section 3 — Visual Video Agent Skills Overview (195 Skills)
+## License
 
-Beyond interactive websites, Motion3D publishes **195 deterministic HTML5-to-MP4 Visual Video Skills** (including **26 permanently free MIT skills**) across 7 production categories. Explore the full library at [**motion3d.dev/skills**](https://motion3d.dev/skills/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) or jump directly to the [**26 Free Skills**](https://motion3d.dev/skills/free/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch):
-
-| Category | Total Skills | Free (MIT) | What It Produces | Browse Category |
-|---|---:|---:|---|---|
-| **Launch Film** (`launch-film`) | **41** | 1 | Flagship product launch trailers, hardware cutaways, and multi-beat release narratives. | [Explore Launch Film](https://motion3d.dev/skills/launch-film/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **UI Demo** (`ui-demo`) | **37** | 1 | Clean product interface showcases, live code-diff walkthroughs, and SaaS workflow demos. | [Explore UI Demo](https://motion3d.dev/skills/ui-demo/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Brand Ident** (`brand-ident`) | **23** | 7 | Studio logo reveals, kinetic typography signatures, and acoustic waveform idents. | [Explore Brand Ident](https://motion3d.dev/skills/brand-ident/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Social Short** (`social-short`) | **26** | 6 | Native 9:16 vertical UI stings, stat manifestos, and fast-paced Reels/Shorts/TikTok reels. | [Explore Social Short](https://motion3d.dev/skills/social-short/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Explainer** (`explainer`) | **28** | 3 | Architectural diagrams, technical mechanisms, and editorial concept explainers. | [Explore Explainer](https://motion3d.dev/skills/explainer/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Motion Craft** (`motion-craft`) | **22** | 4 | Tactile halftone loops, 3D voxel waves, retro terminal promos, and generative motion studies. | [Explore Motion Craft](https://motion3d.dev/skills/motion-craft/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Shot Pack** (`shot-pack`) | **18** | 4 | Reusable atomic chapter openers, seam transitions, kinetic cards, and prompt-command shots. | [Explore Shot Pack](https://motion3d.dev/skills/shot-pack/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-| **Total** | **195** | **26** | All 7 categories searchable live via `search_motion3d_skills` | [All Skills](https://motion3d.dev/skills/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) · [Free Skills](https://motion3d.dev/skills/free/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) |
-
----
-
-## Section 4 — Curated 3D Web Engineering & AI Vibe-Coding Resources
-
-### Essential 3D, Shader & Motion Libraries
-
-- [**Three.js**](https://threejs.org/) — The industry-standard JavaScript 3D library for WebGL/WebGPU scenes, PBR materials, and procedural geometry.
-- [**WebGL2 Fundamentals**](https://webgl2fundamentals.org/) — Deep, practical explanations of the WebGL2 pipeline, VAOs, framebuffers, and matrix math from the ground up.
-- [**The Book of Shaders**](https://thebookofshaders.com/) — Interactive step-by-step guide to GLSL fragment shaders, noise, shaping functions, and procedural textures.
-- [**Inigo Quilez — Distance Functions & Noise**](https://iquilezles.org/articles/) — Essential reference for 2D/3D SDFs, raymarching, domain warping, and smooth color palettes.
-- [**GSAP & ScrollTrigger**](https://gsap.com/) — High-precision timeline choreography and scroll-scrubbed camera/DOM transitions.
-- [**Lenis Smooth Scroll**](https://github.com/darkroomengineering/lenis) — Lightweight inertia scrolling engineered to stay in sync with `requestAnimationFrame` WebGL scenes.
-- [**Model Context Protocol (MCP)**](https://modelcontextprotocol.io/) — Open protocol connecting AI coding agents to live tools, registries, and dynamic catalogs.
-- [**Shadcn Registry Specification**](https://ui.shadcn.com/docs/registry) — Standard JSON schema for shipping zero-lock-in, copy-into-repo UI and WebGL components via `npx shadcn@latest add`.
-
-### 60fps WebGL & AI Vibe-Coding Production Checklist
-
-When asking Claude Code, Cursor, or Codex to build or customize a 3D interactive website, enforce these engineering invariants:
-1. **Clamp Device Pixel Ratio**: Always cap renderer DPR to `Math.min(window.devicePixelRatio, 2)`—rendering 3× mobile canvases at native resolution triples fragment shader cost for negligible visual gain.
-2. **Pause Off-Screen & Hidden Tabs**: Gate `requestAnimationFrame` with `document.hidden` and an `IntersectionObserver` so hero shaders consume `0%` GPU once scrolled below the fold.
-3. **Respect `prefers-reduced-motion`**: Slow shader advection to `0.15×` or render a crisp static frame when reduced motion is enabled.
-4. **Handle Context Loss & Disposal**: Listen to `webglcontextlost` / `webglcontextrestored`, and explicitly `.dispose()` geometries, materials, and render targets on SPA route unmount.
-5. **Use Periodic Noise Loops**: For seamless ambient loops, map `(cos(theta), sin(theta))` into 3D/4D simplex noise instead of ping-pong `sin(t)` reversals.
-6. **Keep Copy Legible Over High-Frequency Shaders**: Pair dark/light solid scrims or pill surfaces behind display typography, and lock tabular numbers (`font-variant-numeric: tabular-nums`) for animated telemetry counters.
-7. **Prefer Procedural Geometry Over Heavy GLBs for First Paint**: Procedural Three.js lattices, instanced meshes, and pure GLSL fragment shaders hit sub-second First Contentful Paint with zero 20 MB `.glb` stalls.
-
----
-
-## Contributing & License
-
-- Want to submit an awesome 3D AI-buildable website, share a WebGL resource, or vote on the next **Road to 50+50** free unlock? Read [CONTRIBUTING.md](CONTRIBUTING.md).
-- This awesome list and all permanently free starter assets are licensed under the **[MIT License](LICENSE)**.
-
----
-
-## 中文速览（适合 Claude Code / Cursor / Codex / Antigravity / OpenClaw）
-
-**`awesome-3d-ai-websites`** 是由 [Motion3D](https://motion3d.dev/zh/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) 维护的 **3D 交互网站与 WebGL/Three.js AI 编程导航库**，收录持续周更的 100% 原创 60fps 实机可交互 3D 网站蓝图（全站整站、3D 首屏、拟物交互组件、WebGL2/GLSL 着色器）以及 **HTML-to-MP4 视觉视频 Agent Skills**：
-
-- **永久免费 MIT 商用起步区**：所有标注 `MIT Free` 的 3D 网页模板与免费视频 Skills 均无需登录、无需 API Key，支持个人与商业项目直接使用。
-- **给 AI 编程智能体（Claude Code / Cursor / Codex / Antigravity / OpenClaw）的两行接入方式**：
-  ```bash
-  # 1. 安装轻量级 Motion3D Agent 路由 Skill（全仓 < 200 KB，内置免费索引与离线起步源码）
-  npx skills add maomyu/motion3d-skills
-
-  # 2. 挂载官方动态 MCP Server（实时检索全站持续更新的 3D 蓝图与视频 Skills，免费资产零 Key 直装）
-  claude mcp add motion3d -- npx -y motion3d-mcp
-  ```
-- **前端项目 Shadcn CLI 一键拉取免费 3D / WebGL 组件**（需已有 `components.json`，输出零构建静态目录 `motion3d/<slug>/`，用 `npx serve motion3d/<slug>` 本地预览）：
-  ```bash
-  npx shadcn@latest add https://motion3d.dev/r/dither-tide.json
-  ```
-- **在线 1:1 实机预览与最新目录**：由于 3D 作品与视频 Skills 持续高频上新，最新全量列表请直接访问 [motion3d.dev/zh](https://motion3d.dev/zh/?utm_source=github&utm_medium=awesome_repo&utm_campaign=v1_launch) 或通过 `motion3d-mcp` 动态查询。
+Licensed under the [MIT License](LICENSE).

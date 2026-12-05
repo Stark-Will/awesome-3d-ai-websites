@@ -27,7 +27,7 @@ Pull requests are welcome for original, high-craft 3D interactive websites, WebG
 At each GitHub Star milestone (`300 ★` → `1,000 ★` → `2,500 ★`), Motion3D permanently unlocks additional 3D websites and Visual Video Skills under the **MIT License**.
 
 To nominate or vote on which live 3D work or Video Skill unlocks next:
-1. Open an Issue (or comment on the pinned **Road to 50+50 Unlock Vote** thread) with the asset slug(s) from [motion3d.dev](https://motion3d.dev/?utm_source=github&utm_medium=awesome_repo&utm_campaign=contributing).
+1. Comment on the pinned **[#1 Road to 50+50 Unlock Vote](https://github.com/maomyu/awesome-3d-ai-websites/issues/1)** thread (or open a new Issue) with the asset slug(s) from [motion3d.dev](https://motion3d.dev).
 2. Add a `+1` reaction to existing nominations you want prioritized.
 3. Top-voted candidates are announced in release notes and added immediately to both `awesome-3d-ai-websites` and [`maomyu/motion3d-skills`](https://github.com/maomyu/motion3d-skills).
 
