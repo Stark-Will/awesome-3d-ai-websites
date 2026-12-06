@@ -1,26 +1,26 @@
-# Motion3D Complete Taxonomy v2 Directory (86 3D Works · 37 Free Video Skills · 2 Browser Tools)
+# Motion3D Complete Taxonomy v2 Directory (91 3D Works · 39 Free Video Skills · 4 MIT Design Skills · 3 Browser Tools)
 
-> Full canonical index of all **86 live 60fps Motion3D web works** (`9` Free MIT + `77` Pro Showcases), all **37 permanently free MIT Video Skills** (out of **296** live skills, `12.50%` free ratio), and **2 zero-login Browser 3D Tools** (**382** core assets + **2** tools, installable via `motion3d-mcp@1.2.0`), organized strictly by Motion3D's **Taxonomy v2 (`5 + 1` Pillars)**.
+> Full canonical index of all **91 live 60fps Motion3D web works** (`9` Free MIT + `82` Pro Showcases), all **39 permanently free MIT Video Skills** (out of **303** live skills, `12.87%` free ratio), **4 Free MIT Design & 3D Craft Skills**, and **3 zero-login Browser 3D Tools** (**394** core assets + **3** tools + **4** craft skills, installable via `motion3d-mcp@1.3.0`), organized strictly by Motion3D's **Taxonomy v2 (`5 + 1` Pillars)**.
 > Return to the balanced community awesome list: [`README.md`](../README.md) · Vote on the next Free MIT unlocks: [`docs/pinned-issue-road-to-50-50.md`](pinned-issue-road-to-50-50.md).
 
 ## Taxonomy v2 Snapshot
 
 | Pillar | Canonical Hub | Live Count | Free MIT / Free |
 |---|---|---:|---:|
-| **1. 3D Websites** (`websites`) | [motion3d.dev/templates](https://motion3d.dev/templates/) | **26** | 0 *(vote in Road to 50+50)* |
-| **2. Sections** (`sections`) | [motion3d.dev/sections](https://motion3d.dev/sections/) | **27** | **1** (`stratum-echo`) |
+| **1. 3D Websites** (`websites`) | [motion3d.dev/templates](https://motion3d.dev/templates/) | **27** | 0 *(vote in Road to 50+50)* |
+| **2. Sections** (`sections`) | [motion3d.dev/sections](https://motion3d.dev/sections/) | **29** | **1** (`stratum-echo`) |
 | **3. Components** (`components`) | [motion3d.dev/components](https://motion3d.dev/components/) | **15** | **3** (`cairn-seal`, `maren-desk`, `solaia-louvre`) |
-| **4. Scenes & Shaders** (`scenes-shaders`) | [motion3d.dev/scenes-shaders](https://motion3d.dev/scenes-shaders/) | **18** | **5** (`dither-tide`, `halftone-swell`, `noctis-loom`, `nocturne-veil`, `pelagic-glass`) |
-| **5. Video Skills** (`video-skills`) | [motion3d.dev/skills](https://motion3d.dev/skills/) | **296** | **31** (`commercial` 18 + `editorial-craft` 14) |
-| **+ Browser 3D Tools** (`assets-tools`) | [motion3d.dev/tools](https://motion3d.dev/tools/) | **2** | **2** *(100% Free, Zero Login)* |
+| **4. Scenes & Shaders** (`scenes-shaders`) | [motion3d.dev/scenes-shaders](https://motion3d.dev/scenes-shaders/) | **20** | **5** (`dither-tide`, `halftone-swell`, `noctis-loom`, `nocturne-veil`, `pelagic-glass`) |
+| **5. Video Skills** (`video-skills`) | [motion3d.dev/skills](https://motion3d.dev/skills/) | **303** | **39** (`commercial` 23 + `editorial-craft` 16) |
+| **+ Tools & MIT Design Skills** (`assets-tools`) | [motion3d.dev/tools](https://motion3d.dev/tools/) · [Agent Skills](https://motion3d.dev/assets/agent-skills/) | **7** | **3 Tools + 4 MIT Design Skills** *(100% Free)* |
 
-**8 Pure Business Industries**: [AI & Frontier Tech](https://motion3d.dev/industry/ai-tech/) (`16`) · [SaaS & Fintech](https://motion3d.dev/industry/saas-fintech/) (`8`) · [Ecommerce & DTC](https://motion3d.dev/industry/ecommerce-dtc/) (`6`) · [Luxury, Fashion & Fragrance](https://motion3d.dev/industry/luxury-fashion/) (`9`) · [Design Studio & Portfolio](https://motion3d.dev/industry/studio-portfolio/) (`12`) · [Architecture, Space & Travel](https://motion3d.dev/industry/architecture-travel/) (`12`) · [Automotive, Mobility & Hardware](https://motion3d.dev/industry/automotive-hardware/) (`10`) · [Culture, Food & Media](https://motion3d.dev/industry/culture-food-media/) (`13`)
+**8 Pure Business Industries**: [AI & Frontier Tech](https://motion3d.dev/industry/ai-tech/) (`17`) · [SaaS & Fintech](https://motion3d.dev/industry/saas-fintech/) (`9`) · [Ecommerce & DTC](https://motion3d.dev/industry/ecommerce-dtc/) (`6`) · [Luxury, Fashion & Fragrance](https://motion3d.dev/industry/luxury-fashion/) (`9`) · [Design Studio & Portfolio](https://motion3d.dev/industry/studio-portfolio/) (`13`) · [Architecture, Space & Travel](https://motion3d.dev/industry/architecture-travel/) (`13`) · [Automotive, Mobility & Hardware](https://motion3d.dev/industry/automotive-hardware/) (`10`) · [Culture, Food & Media](https://motion3d.dev/industry/culture-food-media/) (`14`)
 
-**6 Orthogonal Capabilities**: `3d-object` (46) · `scroll-choreography` (25) · `cursor-physics` (70) · `configurator-cart` (13) · `live-controller` (14) · `audio-reactive` (23)
+**6 Orthogonal Capabilities**: `3d-object` (51) · `scroll-choreography` (26) · `cursor-physics` (74) · `configurator-cart` (13) · `live-controller` (18) · `audio-reactive` (23)
 
 ---
 
-## 1. 3D Websites (26 Works)
+## 1. 3D Websites (27 Works)
 
 Canonical Hub: [motion3d.dev/templates/](https://motion3d.dev/templates/) — Full multi-section 3D flagship websites, interactive e-commerce stores, studios, and scroll-choreographed launch films.
 
@@ -54,7 +54,9 @@ Canonical Hub: [motion3d.dev/templates/](https://motion3d.dev/templates/) — Fu
 - [Cyclorama Pavilion — 360° 3D Rotunda Digital Gallery](https://motion3d.dev/works/cyclorama-hall/) ([Live](https://motion3d.dev/preview/cyclorama-hall/index.html)) *(Maintainer · Live 60fps Showcase · `architecture-travel` · `advanced`)* — 360-degree cylindrical 3D digital gallery descending from an overhead screen well to an eye-level rotunda with 6 interactive screens.
 - [The Quiet Tide — 3D Interactive Paper-Cut Book Site](https://motion3d.dev/works/quiet-tide/) ([Live](https://motion3d.dev/preview/quiet-tide/index.html)) *(Maintainer · Live 60fps Showcase · `culture-food-media` · `advanced`)* — Sun-dappled 3D clothbound interactive book website featuring realistic bent-page turning physics, dynamic shadows, and paper-cut spreads.
 
-### Scroll Films (`scroll-film` · 5) — [Hub](https://motion3d.dev/templates/scroll-film/)
+### Scroll Films (`scroll-film` · 6) — [Hub](https://motion3d.dev/templates/scroll-film/)
+
+- [ScrollDeck 3D — Interactive 3D Keynote & Phone Remote](https://motion3d.dev/works/scroll-deck-3d/) ([Live](https://motion3d.dev/preview/scroll-deck-3d/index.html)) *(Maintainer · Live 60fps Showcase · `saas-fintech` · `advanced` · Live Controller)* — 5-act scroll-driven 3D interactive keynote website with unfolding glass prisms, metric pillars, Z-exploded roadmap, and offline QR Phone Remote.
 
 - [Farorbit — Neptune Deep-Space Observatory](https://motion3d.dev/works/farorbit/) ([Live](https://motion3d.dev/preview/farorbit/index.html)) *(Maintainer · Live 60fps Showcase · `ai-tech` · `advanced`)* — Deep-space observatory flagship driven by five continuous scroll-choreographed WebGL camera acts around a physically shaded 3D Neptune.
 - [Helion Atlas — Celestial Cartography & Starfield Site](https://motion3d.dev/works/helion-atlas/) ([Live](https://motion3d.dev/preview/helion-atlas/index.html)) *(Maintainer · Live 60fps Showcase · `culture-food-media` · `advanced`)* — Dark astronomy and horology flagship floating above 90,000 Keplerian orbital particles with scroll-driven zenith pitch and sweep serif.
@@ -64,11 +66,14 @@ Canonical Hub: [motion3d.dev/templates/](https://motion3d.dev/templates/) — Fu
 
 ---
 
-## 2. Sections (27 Works)
+## 2. Sections (29 Works)
 
 Canonical Hub: [motion3d.dev/sections/](https://motion3d.dev/sections/) — Drop-in 3D & WebGL hero sections, pinned scroll acts, 3D product showcases, and interactive footers ready to embed into any site.
 
-### 3D & WebGL Heroes (`hero-section` · 14) — [Hub](https://motion3d.dev/sections/hero-section/)
+### 3D & WebGL Heroes (`hero-section` · 16) — [Hub](https://motion3d.dev/sections/hero-section/)
+
+- [Cobalt Avian — Monochrome Cobalt 3D Kinetic Halftone Hero](https://motion3d.dev/works/cobalt-avian-halftone/) ([Live](https://motion3d.dev/preview/cobalt-avian-halftone/index.html)) *(Maintainer · Live 60fps Showcase · `studio-portfolio` · `advanced` · Live Controller)* — High-saturation electric-cobalt 3D soaring avian sculpture filtered through a real-time WebGL2 kinetic halftone post-pass shader with 3 palettes.
+- [Lumen Palm — 62K GPU Particle Sculpted Hand Hero](https://motion3d.dev/works/lumen-palm-particles/) ([Live](https://motion3d.dev/preview/lumen-palm-particles/index.html)) *(Maintainer · Live 60fps Showcase · `ai-tech` · `advanced`)* — Zero-GLB procedural 62,000-particle WebGL2 3D sculpted hand hero with 12-node spring cursor force field and click shockwaves.
 
 - [Stratum — Abyssal 3D Bathymetric Crystal Hero](https://motion3d.dev/works/stratum-echo/) ([Live](https://motion3d.dev/preview/stratum-echo/index.html)) *(Maintainer · Free MIT · `ai-tech` · `intermediate`)* — Abyssal dark-teal Three.js hero pairing a damped faceted glass crystal core over a crosshair grid with a live 20fps wireframe sonar card.
 - [Cairn — Sculpted Voxel Habitats & Living Landscapes](https://motion3d.dev/works/cairn-voxel/) ([Live](https://motion3d.dev/preview/cairn-voxel/index.html)) *(Maintainer · Live 60fps Showcase · `architecture-travel` · `intermediate` · Live Controller)* — 100vh hero showcasing a cinematically lit 3D micro-voxel highland canyon beneath editorial serif type, mist nav, and live controls.
@@ -142,11 +147,14 @@ Canonical Hub: [motion3d.dev/components/](https://motion3d.dev/components/) — 
 
 ---
 
-## 4. Scenes & Shaders (18 Works)
+## 4. Scenes & Shaders (20 Works)
 
 Canonical Hub: [motion3d.dev/scenes-shaders/](https://motion3d.dev/scenes-shaders/) — Standalone interactive 3D worlds, WebGL2/GLSL procedural shaders, and seamless 10–12s ambient backgrounds with real-time parameter controllers.
 
-### 3D Scenes (`3d-scene` · 5) — [Hub](https://motion3d.dev/scenes-shaders/3d-scene/)
+### 3D Scenes (`3d-scene` · 7) — [Hub](https://motion3d.dev/scenes-shaders/3d-scene/)
+
+- [Atelier Plinth — Architectural Pavilion Miniature](https://motion3d.dev/works/atelier-plinth-diorama/) ([Live](https://motion3d.dev/preview/atelier-plinth-diorama/index.html)) *(Maintainer · Live 60fps Showcase · `architecture-travel` · `advanced` · Live Controller)* — 100% procedural Three.js floating architectural pavilion miniature with Daylight/Golden/Snow Night moods and live Snowfall & Frost shader.
+- [Qinglan Cloud Realm — Procedural Eastern Mountain-Lake 3D World](https://motion3d.dev/works/wuxia-cloud-realm/) ([Live](https://motion3d.dev/preview/wuxia-cloud-realm/index.html)) *(Maintainer · Live 60fps Showcase · `culture-food-media` · `advanced` · Live Controller)* — Zero-GLB procedural Three.js + GLSL Eastern mountain-lake 3D world with 5 cliff waterfalls, mirror Fresnel lake, 3,800 wind reeds, and Sword Flight autopilot.
 
 - [Aethelis Spiral — 100K Starfield 3D Spiral Galaxy](https://motion3d.dev/works/aethelis-spiral/) ([Live](https://motion3d.dev/preview/aethelis-spiral/index.html)) *(Maintainer · Live 60fps Showcase · `ai-tech` · `advanced`)* — Interactive 100,000-star 3D dual-arm logarithmic spiral galaxy in Three.js and GLSL with blackbody core and damped orbital flight.
 - [Chroma Nocturne — Iridescent Liquid Obsidian WebGL Orb](https://motion3d.dev/works/chroma-nocturne/) ([Live](https://motion3d.dev/preview/chroma-nocturne/index.html)) *(Maintainer · Live 60fps Showcase · `ai-tech` · `advanced` · Live Controller)* — Fullscreen WebGL2 liquid-obsidian iridescent orb with 10s periodic 4D noise morphing, thin-film Fresnel rims, and cursor attraction.
@@ -177,14 +185,19 @@ Canonical Hub: [motion3d.dev/scenes-shaders/](https://motion3d.dev/scenes-shader
 
 ## 5. Video Skills & Browser 3D Tools
 
-Browse all **296 Visual Video Skills** (`commercial` 161: `launch-film` 51, `ui-demo` 49, `brand-ident` 30, `social-short` 31; `editorial-craft` 84: `explainer` 37, `motion-craft` 30, `shot-pack` 18) at [motion3d.dev/skills](https://motion3d.dev/skills/) and all **37 Free MIT Video Skills** (`12.50%` free ratio) at [motion3d.dev/skills/free](https://motion3d.dev/skills/free/).
+Browse all **303 Visual Video Skills** (`commercial` 202: `launch-film` 61, `ui-demo` 61, `brand-ident` 37, `social-short` 43; `editorial-craft` 101: `explainer` 46, `motion-craft` 37, `shot-pack` 18) at [motion3d.dev/skills](https://motion3d.dev/skills/) and all **39 Free MIT Video Skills** (`12.87%` free ratio) at [motion3d.dev/skills/free](https://motion3d.dev/skills/free/).
 
-### Browser 3D Tools (`assets-tools` · 2 Free Zero-Login Tools) — [Hub](https://motion3d.dev/tools/)
+### Browser 3D Tools & MIT Design Skills (`assets-tools` · 3 Tools + 4 MIT Craft Skills) — [Tools](https://motion3d.dev/tools/) · [Design Skills](https://motion3d.dev/assets/agent-skills/)
 
 - [WebGL Hero Generator](https://motion3d.dev/tools/webgl-hero-generator/) *(Maintainer · Free Tool)* — Zero-login in-browser WebGL2 hero shader customizer with instant standalone code and visual export.
 - [3D Showcase Mockup](https://motion3d.dev/tools/3d-showcase-mockup/) *(Maintainer · Free Tool)* — Zero-login in-browser 3D product stage and interactive device showcase generator with instant export.
+- [VFX 4-Layer Flipbook Generator](https://motion3d.dev/tools/vfx-flipbook-generator/) *(Maintainer · Free Tool)* — Zero-login procedural 16-frame 4x4 white-channel VFX spritesheet generator exporting 1024x1024 transparent PNG, Three.js GLSL shader & WebM.
+- [Free MIT Design & 3D Craft Skills (4)](https://motion3d.dev/assets/agent-skills/) *(Maintainer · Free MIT)* — `extract-design-md`, `threejs-60fps-craft`, `web-taste-100-audit`, `image-to-3d-hero`.
 
-### Free MIT Video Skills — Commercial & Launch (`commercial` · 21 Free of 195)
+### Free MIT Video Skills — Commercial & Launch (`commercial` · 23 Free of 202)
+
+- [Vertical 3D Map Route Reel](https://motion3d.dev/skills/vertical-3d-map-route-reel/) *(Maintainer · Free MIT · `social-short` · `9:16` · `12s` · `intermediate`)* — 12s 9:16 porcelain-white 3D city white-model map route animation with glowing cobalt spline, landmark speed cards, and frosted glass ETA pill.
+- [Vertical Neon Growth Graph Reel](https://motion3d.dev/skills/vertical-neon-growth-graph-reel/) *(Maintainer · Free MIT · `social-short` · `9:16` · `10s` · `beginner`)* — 10s 9:16 ultra-minimal dark neon exponential growth curve with multi-layer bloom, glowing orb tracker, massive 0 → 100,000+ counter, and 3 milestone popups.
 
 - [Acoustic Waveform Reveal](https://motion3d.dev/skills/acoustic-waveform-reveal/) *(Maintainer · Free MIT · `brand-ident` · `16:9` · `20s` · `beginner`)* — 20s 16:9 warm-cream and charcoal brand ident pairing a reactive terracotta waveform disc with crisp editorial serif confirmations.
 - [Closing Symbol & Claim Brand Ident](https://motion3d.dev/skills/closing-symbol-claim-ident/) *(Maintainer · Free MIT · `brand-ident` · `16:9` · `12s` · `beginner`)* — 12s 16:9 porcelain gallery brand ident with focus-pulled italic claims, six orbiting ceramic pills, magnetic emblem crystallization, and dual-pill CTA.

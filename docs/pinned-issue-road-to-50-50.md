@@ -1,7 +1,7 @@
 # Road to 50+50 Unlock Vote — Vote Which 3D Templates, Components & Video Skills Go Free MIT Next!
 
 > **Status:** Ready-to-Paste Pinned GitHub Issue Draft (`awesome-3d-ai-websites`)
-> **Current Live Baseline:** **46 / 100 Free MIT Assets Unlocked** (`9` Free 3D Works + `31` Free Visual Video Skills out of **382** verified live assets; `12.50%` free ratio on skills) + **2 Free Zero-Login Browser 3D Tools**
+> **Current Live Baseline:** **48 / 100 Free MIT Assets Unlocked** (`9` Free 3D Works + `39` Free Visual Video Skills out of **394** verified live assets; `12.87%` free ratio on skills) + **4 Free MIT Design & 3D Craft Skills** + **3 Free Zero-Login Browser 3D Tools**
 
 Welcome to the community voting hub for **Motion3D's Road to 50+50**!
 
@@ -12,21 +12,21 @@ As community adoption of [`awesome-3d-ai-websites`](https://github.com/maomyu/aw
 ## Current Progress & Milestone Roadmap
 
 ```text
-Progress: [█████████░░░░░░░░░░░] 46 / 100 Free MIT Assets Unlocked (46%)
-          └─ Live Now: 9 Free 3D Works + 37 Free Video Skills (12.0% of 382 live catalog · 12.50% of 296 skills) + 2 Free Browser Tools
+Progress: [██████████░░░░░░░░░░] 48 / 100 Free MIT Assets Unlocked (48%)
+          └─ Live Now: 9 Free 3D Works + 39 Free Video Skills (12.2% of 394 live catalog · 12.87% of 303 skills) + 4 MIT Design Skills + 3 Free Browser Tools
 ```
 
 | Milestone | GitHub Star Target | Free 3D Works | Free Video Skills | Total Free (MIT) | Unlocks Added | Status |
 |---|---|---:|---:|---:|---|---|
-| **Wave 8 (Live Now)** | Current (`86 + 296 = 382` live) | **9** | **37** | **46** | 9 works + 37 skills | **Live** |
-| **Milestone 1** | **300 ★** | **15** | **37** | **52** | **+6 works & +6 skills** | **Next Up** |
+| **Stage 2 (Live Now)** | Current (`91 + 303 = 394` live) | **9** | **39** | **48** | 9 works + 39 skills | **Live** |
+| **Milestone 1** | **300 ★** | **15** | **39** | **54** | **+6 works** | **Next Up** |
 | **Milestone 2** | **1,000 ★** | **25** | **45** | **70** | +10 works & +8 skills | Planned |
 | **Milestone 3** | **2,500 ★** | **50** | **50** | **100** | +25 works & +5 skills | Goal |
 
 Every newly unlocked asset is published simultaneously to:
 1. [`motion3d.dev/free`](https://motion3d.dev/free/) & [`motion3d.dev/skills/free`](https://motion3d.dev/skills/free/)
 2. Zero-MCP Shadcn CLI registry (`npx shadcn@latest add https://motion3d.dev/r/<slug>.json`)
-3. Anonymous [`motion3d-mcp@1.2.0`](https://github.com/maomyu/motion3d-mcp) & [`motion3d-skills`](https://github.com/maomyu/motion3d-skills)
+3. Anonymous [`motion3d-mcp@1.3.0`](https://github.com/maomyu/motion3d-mcp) & [`motion3d-skills`](https://github.com/maomyu/motion3d-skills)
 
 ---
 
@@ -50,8 +50,8 @@ At **300 ★ (Milestone 1)**, the **top 6 voted 3D Works** and **top 6 voted Vid
 
 ## Browse & Nominate Across All 5 Pillars
 
-### Pillar 1 — 3D Websites (`26` Live · `0` Free Today)
-**Hub:** [motion3d.dev/templates](https://motion3d.dev/templates/) · Subcategories: `full-website` (7) · `ecommerce-store` (11) · `portfolio-studio` (3) · `scroll-film` (5)
+### Pillar 1 — 3D Websites (`27` Live · `0` Free Today)
+**Hub:** [motion3d.dev/templates](https://motion3d.dev/templates/) · Subcategories: `full-website` (7) · `ecommerce-store` (11) · `portfolio-studio` (3) · `scroll-film` (6)
 
 Popular candidates you can preview at 60fps right now:
 - [`heliomesh`](https://motion3d.dev/works/heliomesh/) — Dark obsidian AI photonic compute flagship with WebGL volumetric beam and isometric 3D nodes (`full-website`).
@@ -60,8 +60,8 @@ Popular candidates you can preview at 60fps right now:
 - [`kadenz-m1`](https://motion3d.dev/works/kadenz-m1/) — Pure-WebGL X-Ray frosted glass shader and 62-component scroll-driven hardware disassembly (`scroll-film`).
 - [`farorbit`](https://motion3d.dev/works/farorbit/) — Five continuous scroll-choreographed WebGL camera acts around a physically shaded 3D Neptune (`scroll-film`).
 
-### Pillar 2 — Sections (`27` Live · `1` Free MIT Today: `stratum-echo`)
-**Hub:** [motion3d.dev/sections](https://motion3d.dev/sections/) · Subcategories: `hero-section` (14) · `scroll-section` (4) · `product-stage` (7) · `interactive-footer` (2)
+### Pillar 2 — Sections (`29` Live · `1` Free MIT Today: `stratum-echo`)
+**Hub:** [motion3d.dev/sections](https://motion3d.dev/sections/) · Subcategories: `hero-section` (16) · `scroll-section` (4) · `product-stage` (7) · `interactive-footer` (2)
 
 Popular candidates you can preview at 60fps right now:
 - [`trampane`](https://motion3d.dev/works/trampane/) — Rainy-window WebGL2 hero with cursor fog-wiping, refractive raindrops, and live controller (`hero-section`).
@@ -82,8 +82,8 @@ Popular candidates you can preview at 60fps right now:
 - [`koda-vinyl`](https://motion3d.dev/works/koda-vinyl/) — Architectural 3D circular vinyl archive with slide-out record unboxing and live Web Audio playback (`navigation-layout`).
 - [`nordvale`](https://motion3d.dev/works/nordvale/) — Swiss alabaster private-treasury and neobank workspace with floating obsidian icon rail (`data-hud`).
 
-### Pillar 4 — Scenes & Shaders (`18` Live · `5` Free MIT Today: `dither-tide`, `halftone-swell`, `pelagic-glass`, `noctis-loom`, `nocturne-veil`)
-**Hub:** [motion3d.dev/scenes-shaders](https://motion3d.dev/scenes-shaders/) · Subcategories: `3d-scene` (5) · `webgl-shader` (8) · `ambient-background` (5)
+### Pillar 4 — Scenes & Shaders (`20` Live · `5` Free MIT Today: `dither-tide`, `halftone-swell`, `pelagic-glass`, `noctis-loom`, `nocturne-veil`)
+**Hub:** [motion3d.dev/scenes-shaders](https://motion3d.dev/scenes-shaders/) · Subcategories: `3d-scene` (7) · `webgl-shader` (8) · `ambient-background` (5)
 
 Popular candidates you can preview at 60fps right now:
 - [`chroma-nocturne`](https://motion3d.dev/works/chroma-nocturne/) — Fullscreen WebGL2 liquid-obsidian iridescent orb with 10s periodic noise morphing and live controls (`3d-scene`).
@@ -93,17 +93,18 @@ Popular candidates you can preview at 60fps right now:
 - [`isoline-forge`](https://motion3d.dev/works/isoline-forge/) — Pure WebGL2 topographic contour shader carving vermilion isolines with cursor sculpting (`webgl-shader`).
 - [`vespera-chrome`](https://motion3d.dev/works/vespera-chrome/) — Seamless 10-second WebGL2 cobalt-and-pewter liquid chrome optical background with live controls (`ambient-background`).
 
-### Pillar 5 — Video Skills & Browser 3D Tools (`296` Live Skills · `37` Free MIT Today [12.50%] + `2` Free Browser Tools)
-**Hubs:** [motion3d.dev/skills](https://motion3d.dev/skills/) (`commercial` 161 + `editorial-craft` 84) · [motion3d.dev/tools](https://motion3d.dev/tools/) (2 free zero-login tools: [WebGL Hero Generator](https://motion3d.dev/tools/webgl-hero-generator/) & [3D Showcase Mockup](https://motion3d.dev/tools/3d-showcase-mockup/))
+### Pillar 5 — Video Skills, MIT Design Skills & Browser 3D Tools (`303` Live Skills · `39` Free MIT Today [12.87%] + `4` MIT Design Skills + `3` Free Browser Tools)
+**Hubs:** [motion3d.dev/skills](https://motion3d.dev/skills/) (`commercial` 202 + `editorial-craft` 101) · [motion3d.dev/tools](https://motion3d.dev/tools/) (3 free zero-login tools: [WebGL Hero Generator](https://motion3d.dev/tools/webgl-hero-generator/), [3D Showcase Mockup](https://motion3d.dev/tools/3d-showcase-mockup/) & [VFX Flipbook Generator](https://motion3d.dev/tools/vfx-flipbook-generator/)) · [4 Free MIT Design Skills](https://motion3d.dev/assets/agent-skills/)
 
-Browse all **214 Pro Video Skills** across `launch-film` (51), `ui-demo` (49), `brand-ident` (30), `social-short` (31), `explainer` (37), `motion-craft` (29), and `shot-pack` (18) at [motion3d.dev/skills](https://motion3d.dev/skills/) and drop any slug below to nominate it for the next 6 free MIT video skill unlocks!
+Browse all **264 Pro Video Skills** across `launch-film` (61), `ui-demo` (61), `brand-ident` (37), `social-short` (43), `explainer` (46), `motion-craft` (37), and `shot-pack` (18) at [motion3d.dev/skills](https://motion3d.dev/skills/) and drop any slug below to nominate it for the next free MIT video skill unlocks!
 
 ---
 
-## Already Unlocked Free MIT Today (`40` Live Assets)
+## Already Unlocked Free MIT Today (`48` Commercial Assets + `4` Design Skills + `3` Tools)
 
 - **9 Free 3D Works**: `stratum-echo`, `solaia-louvre`, `cairn-seal`, `maren-desk`, `dither-tide`, `halftone-swell`, `pelagic-glass`, `noctis-loom`, `nocturne-veil`
-- **37 Free Video Skills**: Full list in [`docs/motion3d-directory.md`](motion3d-directory.md#5-video-skills--browser-3d-tools) & [motion3d.dev/skills/free](https://motion3d.dev/skills/free/)
-- **2 Free Browser 3D Tools**: [WebGL Hero Generator](https://motion3d.dev/tools/webgl-hero-generator/) · [3D Showcase Mockup](https://motion3d.dev/tools/3d-showcase-mockup/)
+- **39 Free Video Skills**: Full list in [`docs/motion3d-directory.md`](motion3d-directory.md#5-video-skills--browser-3d-tools) & [motion3d.dev/skills/free](https://motion3d.dev/skills/free/)
+- **4 Free MIT Design & 3D Craft Skills**: `extract-design-md`, `threejs-60fps-craft`, `web-taste-100-audit`, `image-to-3d-hero` ([Hub](https://motion3d.dev/assets/agent-skills/))
+- **3 Free Browser 3D Tools**: [WebGL Hero Generator](https://motion3d.dev/tools/webgl-hero-generator/) · [3D Showcase Mockup](https://motion3d.dev/tools/3d-showcase-mockup/) · [VFX 4-Layer Flipbook Generator](https://motion3d.dev/tools/vfx-flipbook-generator/)
 
 Drop your votes below — let's build the best open 3D & Agent Video starter library on GitHub together!

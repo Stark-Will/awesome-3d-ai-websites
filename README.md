@@ -10,13 +10,13 @@
 [![Live Catalog](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmotion3d.dev%2Fstats.json&query=%24.all_total&suffix=%20Assets&label=Motion3D%20Catalog&color=7c3aed)](docs/motion3d-directory.md)
 [![Road to 50+50 Vote](https://img.shields.io/badge/Vote-Road%20to%2050%2B50-ea580c)](docs/pinned-issue-road-to-50-50.md)
 
-[Live 3D Showcases](#award-winning-live-3d--webgl-websites) · [3D Engines](#core-3d-web-engines--framework-bindings) · [Shaders & Motion](#shaders-scroll--kinetic-motion) · [AI Agent Skills](#ai-coding-agent-3d--video-skills) · [5-Pillar Starters](#motion3d-5-pillar-showcase--free-mit-starters) · [Full 86-Work Directory](docs/motion3d-directory.md) · [中文速览](#中文速览)
+[Live 3D Showcases](#award-winning-live-3d--webgl-websites) · [3D Engines](#core-3d-web-engines--framework-bindings) · [Shaders & Motion](#shaders-scroll--kinetic-motion) · [AI Agent Skills](#ai-coding-agent-3d--video-skills) · [5-Pillar Starters](#motion3d-5-pillar-showcase--free-mit-starters) · [Full 91-Work Directory](docs/motion3d-directory.md) · [中文速览](#中文速览)
 
 </div>
 
 ---
 
-> **Transparency Note:** This community list is maintained by [Motion3D](https://motion3d.dev). Independent community showcases and open-source projects make up **63%** of this curated list (`52` third-party resources vs. `30` curated maintainer items). Maintainer-authored starters, tools, and showcases are explicitly tagged `(Maintainer · ...)` and organized by Motion3D's 5 Pillars; the complete 86-work catalog lives separately in [`docs/motion3d-directory.md`](docs/motion3d-directory.md). Community PRs for high-craft live 3D sites and OSS tools are warmly welcomed — see [CONTRIBUTING.md](CONTRIBUTING.md).
+> **Transparency Note:** This community list is maintained by [Motion3D](https://motion3d.dev). Independent community showcases and open-source projects make up **63%** of this curated list (`52` third-party resources vs. `30` curated maintainer items). Maintainer-authored starters, tools, and showcases are explicitly tagged `(Maintainer · ...)` and organized by Motion3D's 5 Pillars; the complete 91-work catalog lives separately in [`docs/motion3d-directory.md`](docs/motion3d-directory.md). Community PRs for high-craft live 3D sites and OSS tools are warmly welcomed — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Contents
 
@@ -25,11 +25,11 @@
 - [Shaders, Scroll & Kinetic Motion](#shaders-scroll--kinetic-motion)
 - [AI Coding Agent 3D & Video Skills](#ai-coding-agent-3d--video-skills)
 - [Motion3D 5-Pillar Showcase & Free MIT Starters](#motion3d-5-pillar-showcase--free-mit-starters)
-  - [1. 3D Websites (`/templates/` — 26 Works)](#1-3d-websites-templates--26-works)
-  - [2. Sections (`/sections/` — 27 Works)](#2-sections-sections--27-works)
+  - [1. 3D Websites (`/templates/` — 27 Works)](#1-3d-websites-templates--27-works)
+  - [2. Sections (`/sections/` — 29 Works)](#2-sections-sections--29-works)
   - [3. Components (`/components/` — 15 Works)](#3-components-components--15-works)
-  - [4. Scenes & Shaders (`/scenes-shaders/` — 18 Works)](#4-scenes--shaders-scenes-shaders--18-works)
-  - [5. Video Skills & Browser 3D Tools (`/skills/` 296 + `/tools/` 2)](#5-video-skills--browser-3d-tools-skills-296--tools-2)
+  - [4. Scenes & Shaders (`/scenes-shaders/` — 20 Works)](#4-scenes--shaders-scenes-shaders--20-works)
+  - [5. Video Skills, MIT Design Skills & Browser Tools (`/skills/` 303 + `/tools/` 3 + `/assets/agent-skills/` 4)](#5-video-skills-mit-design-skills--browser-tools-skills-303--tools-3--assetsagent-skills-4)
 - [Performance, Profiling & Asset Pipelines](#performance-profiling--asset-pipelines)
 - [Road to 50+50 Community Unlock Vote](#road-to-5050-community-unlock-vote)
 - [中文速览](#中文速览)
@@ -109,15 +109,15 @@ Open-source MCP servers, agent skill packs, and programmatic video engines built
 - [BlenderMCP](https://github.com/ahujasid/blender-mcp) — Two-way MCP bridge enabling Claude and AI coding agents to build, light, and script 3D scenes directly inside Blender.
 - [Three.js Resources](https://threejsresources.com) — Community-curated hub of Three.js libraries, shaders, demos, and educational guides.
 - [24fps Agent Skills](https://24fps.dev/skills) — Curated directory of agent skills for motion graphics, product launch videos, and programmatic animation.
-- [motion3d-skills](https://github.com/maomyu/motion3d-skills) *(Maintainer · Free MIT)* — Offline starter skills (2 HTML-to-MP4 video skills + 1 WebGL2 shader) and Taxonomy v2 router to 46 free MIT assets.
-- [motion3d-mcp](https://github.com/maomyu/motion3d-mcp) *(Maintainer · Free MIT · `v1.2.0`)* — Official MCP server (`motion3d-mcp@1.2.0`) for Taxonomy v2 catalog search and zero-key install of 46 free MIT assets across 382 live works & skills.
+- [motion3d-skills](https://github.com/maomyu/motion3d-skills) *(Maintainer · Free MIT)* — Offline starter skills (2 HTML-to-MP4 video skills + 1 WebGL2 shader + 4 MIT design & 3D craft skills) and Taxonomy v2 router to 48 free MIT assets.
+- [motion3d-mcp](https://github.com/maomyu/motion3d-mcp) *(Maintainer · Free MIT · `v1.3.0`)* — Official MCP server (`motion3d-mcp@1.3.0`) for Taxonomy v2 catalog search and zero-key install of 48 free MIT assets across 394 live works & skills.
 - [Motion3D Shadcn Registry](https://motion3d.dev/r/registry.json) *(Maintainer · Free MIT)* — Zero-MCP `npx shadcn@latest add` registry serving 9 standalone 60fps 3D/WebGL starter blocks.
 
 ---
 
 ## Motion3D 5-Pillar Showcase & Free MIT Starters
 
-Curated highlights maintained by [Motion3D](https://motion3d.dev) organized across its **5 Taxonomy v2 Pillars** (`382` verified assets = `86` 3D works [9 Free MIT] + `296` Video Skills [37 Free MIT, 12.50%] = `40` Free MIT, plus `2` free zero-login browser 3D tools). Every free MIT block installs anonymously via `npx shadcn@latest add` or `motion3d-mcp@1.2.0`. Browse all 86 works and 31 free video skills in [`docs/motion3d-directory.md`](docs/motion3d-directory.md).
+Curated highlights maintained by [Motion3D](https://motion3d.dev) organized across its **5 Taxonomy v2 Pillars** (`394` verified assets = `91` 3D works [9 Free MIT] + `303` Video Skills [39 Free MIT, 12.87%] = `48` Free MIT, plus `4` Free MIT Design & 3D Craft Skills and `3` free zero-login browser 3D tools). Every free MIT block installs anonymously via `npx shadcn@latest add` or `motion3d-mcp@1.3.0`. Browse all 91 works and 39 free video skills in [`docs/motion3d-directory.md`](docs/motion3d-directory.md).
 
 <table>
   <tr>
@@ -144,18 +144,18 @@ Curated highlights maintained by [Motion3D](https://motion3d.dev) organized acro
   </tr>
 </table>
 
-### 1. 3D Websites (`/templates/` — 26 Works)
+### 1. 3D Websites (`/templates/` — 27 Works)
 
-Full multi-section 3D flagship websites across `full-website` (7), `ecommerce-store` (11), `portfolio-studio` (3), and `scroll-film` (5) — [Browse Hub](https://motion3d.dev/templates/) · [All 26 Works](docs/motion3d-directory.md#1-3d-websites-26-works):
+Full multi-section 3D flagship websites across `full-website` (7), `ecommerce-store` (11), `portfolio-studio` (3), and `scroll-film` (6) — [Browse Hub](https://motion3d.dev/templates/) · [All Works](docs/motion3d-directory.md):
 
 - [Heliomesh — Photonic Stream Compute AI Flagship](https://motion3d.dev/works/heliomesh/) ([Live](https://motion3d.dev/preview/heliomesh/index.html)) *(Maintainer · Showcase · `full-website`)* — Dark obsidian AI photonic compute website uniting a WebGL amber volumetric light beam, isometric 3D wireframe nodes, and enterprise bento.
 - [Albaia — Coastal Architectural Objects 3D Pavilion](https://motion3d.dev/works/albaia/) ([Live](https://motion3d.dev/preview/albaia/index.html)) *(Maintainer · Showcase · `ecommerce-store`)* — Mediterranean 3D stucco pavilion boutique with spline camera flights across 4 object rooms, draggable brass rail, and shopping bag drawer.
 - [Cyclorama Pavilion — 360° 3D Rotunda Digital Gallery](https://motion3d.dev/works/cyclorama-hall/) ([Live](https://motion3d.dev/preview/cyclorama-hall/index.html)) *(Maintainer · Showcase · `portfolio-studio`)* — 360-degree cylindrical 3D digital gallery descending from an overhead screen well to an eye-level rotunda with 6 interactive screens.
 - [Kadenz M1 — X-Ray 3D Spatial Acoustic Hardware](https://motion3d.dev/works/kadenz-m1/) ([Live](https://motion3d.dev/preview/kadenz-m1/index.html)) *(Maintainer · Showcase · `scroll-film`)* — Zero-video WebGL spatial acoustic hardware flagship with a translucent X-Ray glass shader and 62-component scroll-driven disassembly.
 
-### 2. Sections (`/sections/` — 27 Works)
+### 2. Sections (`/sections/` — 29 Works)
 
-Drop-in 3D heroes, scroll acts, product stages, and WebGL footers across `hero-section` (14), `scroll-section` (4), `product-stage` (7), and `interactive-footer` (2) — [Browse Hub](https://motion3d.dev/sections/) · [All 27 Works](docs/motion3d-directory.md#2-sections-27-works):
+Drop-in 3D heroes, scroll acts, product stages, and WebGL footers across `hero-section` (16), `scroll-section` (4), `product-stage` (7), and `interactive-footer` (2) — [Browse Hub](https://motion3d.dev/sections/) · [All Works](docs/motion3d-directory.md):
 
 - [Stratum — Abyssal 3D Bathymetric Crystal Hero](https://motion3d.dev/works/stratum-echo/) ([Live](https://motion3d.dev/preview/stratum-echo/index.html)) *(Maintainer · Free MIT · `hero-section`)* — Abyssal dark-teal Three.js hero pairing a damped faceted glass crystal core over a crosshair grid with a live 20fps wireframe sonar card.
 - [Bronze Vault — 160K Point-Cloud Museum Exhibition](https://motion3d.dev/works/bronze-vault/) ([Live](https://motion3d.dev/preview/bronze-vault/index.html)) *(Maintainer · Showcase · `scroll-section`)* — Nocturnal museum hero rendering a 160,000-particle bronze bust with elastic cursor dispersion, dual-color nebula breakup, and rotation.
@@ -172,9 +172,9 @@ Modular 3D UI cards, tactile micro-interactions, spatial showcases, and telemetr
 - [Solstice Prism — 3D Holographic Foil Collector Card](https://motion3d.dev/works/solstice-prism/) ([Live](https://motion3d.dev/preview/solstice-prism/index.html)) *(Maintainer · Showcase · `3d-ui`)* — Interactive 3D holographic metallic foil collector card with a thin-film diffraction shader, damped pointer tilt, and 180-degree flip.
 - [Koda — Architectural 3D Vinyl Archive](https://motion3d.dev/works/koda-vinyl/) ([Live](https://motion3d.dev/preview/koda-vinyl/index.html)) *(Maintainer · Showcase · `navigation-layout`)* — Architectural 3D circular vinyl archive combining a mechanical platter shelf, 16 sleeve spines, slide-out unboxing, and Web Audio play.
 
-### 4. Scenes & Shaders (`/scenes-shaders/` — 18 Works)
+### 4. Scenes & Shaders (`/scenes-shaders/` — 20 Works)
 
-Standalone interactive 3D worlds, WebGL2/GLSL shaders, and 10–12s ambient loops across `3d-scene` (5), `webgl-shader` (8), and `ambient-background` (5) — [Browse Hub](https://motion3d.dev/scenes-shaders/) · [All 18 Works](docs/motion3d-directory.md#4-scenes--shaders-18-works):
+Standalone interactive 3D worlds, WebGL2/GLSL shaders, and 10–12s ambient loops across `3d-scene` (7), `webgl-shader` (8), and `ambient-background` (5) — [Browse Hub](https://motion3d.dev/scenes-shaders/) · [All Works](docs/motion3d-directory.md):
 
 - [Dither Tide — 4-Color Ordered Dither Fluid Shader](https://motion3d.dev/works/dither-tide/) ([Live](https://motion3d.dev/preview/dither-tide/index.html)) *(Maintainer · Free MIT · `webgl-shader`)* — Full-screen WebGL2 domain-warped FBM fluid shader quantized through a screen-locked 4x4 Bayer matrix in a 4-color thermal palette.
 - [Swell Optics — Halftone Swell 45° Fluid WebGL2 Shader](https://motion3d.dev/works/halftone-swell/) ([Live](https://motion3d.dev/preview/halftone-swell/index.html)) *(Maintainer · Free MIT · `webgl-shader`)* — Zero-dependency 45-degree lithographic halftone fluid wave WebGL2 shader with pointer gravity ripples and light/dark polarity toggle.
@@ -183,9 +183,9 @@ Standalone interactive 3D worlds, WebGL2/GLSL shaders, and 10–12s ambient loop
 - [Nocturne Veil — 35mm Film-Grain Aurora Mesh Shader](https://motion3d.dev/works/nocturne-veil/) ([Live](https://motion3d.dev/preview/nocturne-veil/index.html)) *(Maintainer · Free MIT · `ambient-background`)* — Seamless 12-second WebGL2 35mm film-grain aurora mesh shader orbiting four warm Gaussian light fields across obsidian with zero banding.
 - [Chroma Nocturne — Iridescent Liquid Obsidian WebGL Orb](https://motion3d.dev/works/chroma-nocturne/) ([Live](https://motion3d.dev/preview/chroma-nocturne/index.html)) *(Maintainer · Showcase · `3d-scene`)* — Fullscreen WebGL2 liquid-obsidian iridescent orb with 10s periodic 4D noise morphing, thin-film Fresnel rims, and cursor attraction.
 
-### 5. Video Skills & Browser 3D Tools (`/skills/` 296 + `/tools/` 2)
+### 5. Video Skills, MIT Design Skills & Browser Tools (`/skills/` 303 + `/tools/` 3 + `/assets/agent-skills/` 4)
 
-Deterministic HTML-to-MP4 Agent Skills across `commercial` (195: `launch-film` 61, `ui-demo` 61, `brand-ident` 37, `social-short` 36) and `editorial-craft` (101: `explainer` 46, `motion-craft` 37, `shot-pack` 18), plus 2 free zero-login browser 3D generators — [Video Skills Hub](https://motion3d.dev/skills/) · [37 Free MIT Skills](docs/motion3d-directory.md#5-video-skills--browser-3d-tools) · [Browser Tools](https://motion3d.dev/tools/):
+Deterministic HTML-to-MP4 Agent Skills across `commercial` (202: `launch-film` 61, `ui-demo` 61, `brand-ident` 37, `social-short` 43) and `editorial-craft` (101: `explainer` 46, `motion-craft` 37, `shot-pack` 18), plus 3 free zero-login browser 3D generators and 4 free MIT Design & 3D Craft Skills — [Video Skills Hub](https://motion3d.dev/skills/) · [39 Free MIT Skills](docs/motion3d-directory.md#5-video-skills--browser-3d-tools) · [Browser Tools](https://motion3d.dev/tools/) · [4 MIT Design Skills](https://motion3d.dev/assets/agent-skills/):
 
 - [Code Diff Devtool Launch](https://motion3d.dev/skills/code-diff-devtool-launch/) *(Maintainer · Free MIT · `commercial` / `ui-demo`)* — 20s 16:9 architectural devtool launch film with floating charcoal terminal morph, live code-diff workbench, and minimalist proof cards.
 - [Vertical Velocity Sting](https://motion3d.dev/skills/vertical-velocity-sting/) *(Maintainer · Free MIT · `commercial` / `social-short`)* — 12s 9:16 high-key vertical UI micro-choreography sting with macro card push-ins, kinetic counters, aligned navs, and cursor popovers.
@@ -195,8 +195,10 @@ Deterministic HTML-to-MP4 Agent Skills across `commercial` (195: `launch-film` 6
 - [3D Voxel Terrain Wave & Particle Galaxy](https://motion3d.dev/skills/voxel-terrain-galaxy-reel/) *(Maintainer · Free MIT · `editorial-craft` / `motion-craft`)* — 15s 16:9 procedural 3D motion-craft reel combining extruded kinetic type, crimson voxel shockwaves, orbital rings, and particle galaxy.
 - [WebGL Hero Generator](https://motion3d.dev/tools/webgl-hero-generator/) *(Maintainer · Free Tool)* — Zero-login in-browser WebGL2 hero shader customizer with instant standalone code and visual export.
 - [3D Showcase Mockup](https://motion3d.dev/tools/3d-showcase-mockup/) *(Maintainer · Free Tool)* — Zero-login in-browser 3D product stage and interactive device showcase generator with instant export.
+- [VFX 4-Layer Flipbook Generator](https://motion3d.dev/tools/vfx-flipbook-generator/) *(Maintainer · Free Tool)* — Zero-login procedural 16-frame 4x4 white-channel VFX spritesheet generator exporting 1024x1024 transparent PNG, Three.js GLSL shaders & WebM loops.
+- [4 Free MIT Design & 3D Craft Agent Skills](https://motion3d.dev/assets/agent-skills/) *(Maintainer · Free MIT)* — `extract-design-md`, `threejs-60fps-craft`, `web-taste-100-audit`, and `image-to-3d-hero` for Claude Code, Cursor & Codex.
 
-> Explore all **86 live 3D works** and all **37 free MIT video skills** in [`docs/motion3d-directory.md`](docs/motion3d-directory.md), or install free MIT starters via `npx skills add maomyu/motion3d-skills` and `claude mcp add motion3d -- npx -y motion3d-mcp` (`motion3d-mcp@1.2.0`).
+> Explore all **91 live 3D works** and all **39 free MIT video skills** in [`docs/motion3d-directory.md`](docs/motion3d-directory.md), or install free MIT starters via `npx skills add maomyu/motion3d-skills` and `claude mcp add motion3d -- npx -y motion3d-mcp` (`motion3d-mcp@1.3.0`).
 
 ---
 
@@ -213,12 +215,12 @@ Essential tools for keeping real-time WebGL2/WebGPU sites locked at 60fps across
 
 ## Road to 50+50 Community Unlock Vote
 
-As community adoption grows, Motion3D permanently unlocks additional MIT-licensed 3D works and Video Skills across all 5 Pillars at each milestone (`46 / 100` live today):
+As community adoption grows, Motion3D permanently unlocks additional MIT-licensed 3D works and Video Skills across all 5 Pillars at each milestone (`48 / 100` live today):
 
 | Milestone | Star Target | Free 3D Works | Free Video Skills | Total Free (MIT) | Status |
 |---|---|---:|---:|---:|---|
-| **Wave 8 (Live Now)** | Current (`86 + 296 = 382` live + `2` tools) | **9** | **37** | **46** | **Live** |
-| **Milestone 1** | `300 ★` | **15** | **37** | **52** | Next |
+| **Stage 2 (Live Now)** | Current (`91 + 303 = 394` live + `3` tools + `4` craft skills) | **9** | **39** | **48** | **Live** |
+| **Milestone 1** | `300 ★` | **15** | **39** | **54** | Next |
 | **Milestone 2** | `1,000 ★` | **25** | **45** | **70** | Planned |
 | **Milestone 3** | `2,500 ★` | **50** | **50** | **100** | Goal |
 
@@ -231,7 +233,7 @@ Review the 5-Pillar candidate nominations and voting guide in [`docs/pinned-issu
 **`awesome-3d-ai-websites`** 是一份面向 3D Web 开发者与 AI 编程智能体（Claude Code、Cursor、Codex、Antigravity、OpenClaw）的社区精选清单：
 
 - **坚持社区生态平衡（63% 独立开源与顶级标杆）**：收录 Bruno Simon、Lusion、Active Theory、Igloo Inc.、Codrops、Shadertoy、Three.js、React Three Fiber、Drei、TresJS、OGL、GSAP、Lenis、Lygia、Remotion、HyperFrames、BlenderMCP 等 **52 项** 独立社区标杆、引擎、着色器与性能工具。
-- **按五大支柱重组的维护方（[Motion3D](https://motion3d.dev/zh/)）免费起步包**：按 **3D 整站（26）** · **首屏与区块（27）** · **交互组件（15）** · **场景与着色器（18）** · **视频 Skills（296）与免费在线 3D 工具（2）** 清晰呈现，含 9 款永久免费 MIT 3D 区块（支持 `npx shadcn@latest add` 一键安装）与 37 款免费 HTML-to-MP4 视频技能（技能免费率 12.50%，合计 46 款永久免费 MIT 资产，适配 `motion3d-mcp@1.2.0`）；完整 86 套 3D 作品与 37 套免费视频技能目录见 [`docs/motion3d-directory.md`](docs/motion3d-directory.md)。
+- **按五大支柱重组的维护方（[Motion3D](https://motion3d.dev/zh/)）免费起步包**：按 **3D 整站（27）** · **首屏与区块（29）** · **交互组件（15）** · **场景与着色器（20）** · **视频 Skills（303）、4 套免费 MIT 设计 Skills 与 3 款免费在线 3D 工具** 清晰呈现，含 9 款永久免费 MIT 3D 区块（支持 `npx shadcn@latest add` 一键安装）与 39 款免费 HTML-to-MP4 视频技能（技能免费率 12.87%，合计 48 款永久免费 MIT 商用资产 + 4 套设计 Skills，适配 `motion3d-mcp@1.3.0`）；完整 91 套 3D 作品与 39 套免费视频技能目录见 [`docs/motion3d-directory.md`](docs/motion3d-directory.md)。
 - **欢迎提交 PR 与社区投票**：欢迎补充优质 3D 开源网站/工具（见 [CONTRIBUTING.md](CONTRIBUTING.md)），也欢迎参考 [`docs/pinned-issue-road-to-50-50.md`](docs/pinned-issue-road-to-50-50.md) 为下一批 MIT 免费解锁作品投票。
 
 ---
