@@ -1,6 +1,6 @@
-# Motion3D Complete Taxonomy v2 Directory (86 3D Works · 32 Free Video Skills · 2 Browser Tools)
+# Motion3D Complete Taxonomy v2 Directory (86 3D Works · 37 Free Video Skills · 2 Browser Tools)
 
-> Full canonical index of all **86 live 60fps Motion3D web works** (`9` Free MIT + `77` Pro Showcases), all **32 permanently free MIT Video Skills** (out of **246** live skills, `13.01%` free ratio), and **2 zero-login Browser 3D Tools** (**332** core assets + **2** tools, installable via `motion3d-mcp@1.2.0`), organized strictly by Motion3D's **Taxonomy v2 (`5 + 1` Pillars)**.
+> Full canonical index of all **86 live 60fps Motion3D web works** (`9` Free MIT + `77` Pro Showcases), all **37 permanently free MIT Video Skills** (out of **296** live skills, `12.50%` free ratio), and **2 zero-login Browser 3D Tools** (**382** core assets + **2** tools, installable via `motion3d-mcp@1.2.0`), organized strictly by Motion3D's **Taxonomy v2 (`5 + 1` Pillars)**.
 > Return to the balanced community awesome list: [`README.md`](../README.md) · Vote on the next Free MIT unlocks: [`docs/pinned-issue-road-to-50-50.md`](pinned-issue-road-to-50-50.md).
 
 ## Taxonomy v2 Snapshot
@@ -11,7 +11,7 @@
 | **2. Sections** (`sections`) | [motion3d.dev/sections](https://motion3d.dev/sections/) | **27** | **1** (`stratum-echo`) |
 | **3. Components** (`components`) | [motion3d.dev/components](https://motion3d.dev/components/) | **15** | **3** (`cairn-seal`, `maren-desk`, `solaia-louvre`) |
 | **4. Scenes & Shaders** (`scenes-shaders`) | [motion3d.dev/scenes-shaders](https://motion3d.dev/scenes-shaders/) | **18** | **5** (`dither-tide`, `halftone-swell`, `noctis-loom`, `nocturne-veil`, `pelagic-glass`) |
-| **5. Video Skills** (`video-skills`) | [motion3d.dev/skills](https://motion3d.dev/skills/) | **246** | **31** (`commercial` 18 + `editorial-craft` 14) |
+| **5. Video Skills** (`video-skills`) | [motion3d.dev/skills](https://motion3d.dev/skills/) | **296** | **31** (`commercial` 18 + `editorial-craft` 14) |
 | **+ Browser 3D Tools** (`assets-tools`) | [motion3d.dev/tools](https://motion3d.dev/tools/) | **2** | **2** *(100% Free, Zero Login)* |
 
 **8 Pure Business Industries**: [AI & Frontier Tech](https://motion3d.dev/industry/ai-tech/) (`16`) · [SaaS & Fintech](https://motion3d.dev/industry/saas-fintech/) (`8`) · [Ecommerce & DTC](https://motion3d.dev/industry/ecommerce-dtc/) (`6`) · [Luxury, Fashion & Fragrance](https://motion3d.dev/industry/luxury-fashion/) (`9`) · [Design Studio & Portfolio](https://motion3d.dev/industry/studio-portfolio/) (`12`) · [Architecture, Space & Travel](https://motion3d.dev/industry/architecture-travel/) (`12`) · [Automotive, Mobility & Hardware](https://motion3d.dev/industry/automotive-hardware/) (`10`) · [Culture, Food & Media](https://motion3d.dev/industry/culture-food-media/) (`13`)
@@ -177,14 +177,14 @@ Canonical Hub: [motion3d.dev/scenes-shaders/](https://motion3d.dev/scenes-shader
 
 ## 5. Video Skills & Browser 3D Tools
 
-Browse all **246 Visual Video Skills** (`commercial` 161: `launch-film` 51, `ui-demo` 49, `brand-ident` 30, `social-short` 31; `editorial-craft` 84: `explainer` 37, `motion-craft` 30, `shot-pack` 18) at [motion3d.dev/skills](https://motion3d.dev/skills/) and all **32 Free MIT Video Skills** (`13.01%` free ratio) at [motion3d.dev/skills/free](https://motion3d.dev/skills/free/).
+Browse all **296 Visual Video Skills** (`commercial` 161: `launch-film` 51, `ui-demo` 49, `brand-ident` 30, `social-short` 31; `editorial-craft` 84: `explainer` 37, `motion-craft` 30, `shot-pack` 18) at [motion3d.dev/skills](https://motion3d.dev/skills/) and all **37 Free MIT Video Skills** (`12.50%` free ratio) at [motion3d.dev/skills/free](https://motion3d.dev/skills/free/).
 
 ### Browser 3D Tools (`assets-tools` · 2 Free Zero-Login Tools) — [Hub](https://motion3d.dev/tools/)
 
 - [WebGL Hero Generator](https://motion3d.dev/tools/webgl-hero-generator/) *(Maintainer · Free Tool)* — Zero-login in-browser WebGL2 hero shader customizer with instant standalone code and visual export.
 - [3D Showcase Mockup](https://motion3d.dev/tools/3d-showcase-mockup/) *(Maintainer · Free Tool)* — Zero-login in-browser 3D product stage and interactive device showcase generator with instant export.
 
-### Free MIT Video Skills — Commercial & Launch (`commercial` · 18 Free of 161)
+### Free MIT Video Skills — Commercial & Launch (`commercial` · 21 Free of 195)
 
 - [Acoustic Waveform Reveal](https://motion3d.dev/skills/acoustic-waveform-reveal/) *(Maintainer · Free MIT · `brand-ident` · `16:9` · `20s` · `beginner`)* — 20s 16:9 warm-cream and charcoal brand ident pairing a reactive terracotta waveform disc with crisp editorial serif confirmations.
 - [Closing Symbol & Claim Brand Ident](https://motion3d.dev/skills/closing-symbol-claim-ident/) *(Maintainer · Free MIT · `brand-ident` · `16:9` · `12s` · `beginner`)* — 12s 16:9 porcelain gallery brand ident with focus-pulled italic claims, six orbiting ceramic pills, magnetic emblem crystallization, and dual-pill CTA.
@@ -205,7 +205,11 @@ Browse all **246 Visual Video Skills** (`commercial` 161: `launch-film` 51, `ui-
 - [Vertical Velocity Sting](https://motion3d.dev/skills/vertical-velocity-sting/) *(Maintainer · Free MIT · `social-short` · `9:16` · `12s` · `intermediate`)* — 12s 9:16 high-key vertical UI micro-choreography sting with macro card push-ins, kinetic counters, aligned navs, and cursor popovers.
 - [Code Diff Devtool Launch](https://motion3d.dev/skills/code-diff-devtool-launch/) *(Maintainer · Free MIT · `ui-demo` · `16:9` · `20s` · `intermediate`)* — 20s 16:9 architectural devtool launch film with floating charcoal terminal morph, live code-diff workbench, and minimalist proof cards.
 
-### Free MIT Video Skills — Editorial & Motion Craft (`editorial-craft` · 14 Free of 85)
+- [Tagline Frame Build Brand Ident](https://motion3d.dev/skills/tagline-frame-build-ident/) *(Maintainer · Free MIT · `brand-ident` · `16:9` · `12s` · `intermediate`)* — 12s 16:9 precision typography brand ident assembling hairline frames, crisp tagline reveal, and geometric seal.
+- [Type Specimen Kinetic Reveal Ident](https://motion3d.dev/skills/type-specimen-reveal-ident/) *(Maintainer · Free MIT · `brand-ident` · `16:9` · `12s` · `intermediate`)* — 12s 16:9 kinetic type-specimen brand ident showcasing variable weight shifts, baseline guides, and clean monogram lockup.
+- [9:16 Polygon Wipe Transition Reel](https://motion3d.dev/skills/vertical-polygon-wipe-reel/) *(Maintainer · Free MIT · `social-short` · `9:16` · `12s` · `intermediate`)* — 12s 9:16 vertical social reel using geometric polygon wipes, crisp contrast shifts, and kinetic captions.
+
+### Free MIT Video Skills — Editorial & Motion Craft (`editorial-craft` · 16 Free of 101)
 
 - [Editorial Chalk Card & Metaphor Explainer](https://motion3d.dev/skills/editorial-chalk-card-explainer/) *(Maintainer · Free MIT · `explainer` · `16:9` · `16s` · `intermediate`)* — 16s 16:9 dark-chalkboard explainer uniting a dot-matrix classifier conveyor, document stamping, confidence callouts, and mesh sieve.
 - [ROI Metric Board & Attribution Explainer](https://motion3d.dev/skills/roi-metric-board-explainer/) *(Maintainer · Free MIT · `explainer` · `16:9` · `14s` · `intermediate`)* — 14s 16:9 light-studio SaaS explainer uniting a live KPI metric board, revenue velocity curve, content attribution ledger, and vertical channel carousel.
@@ -213,6 +217,8 @@ Browse all **246 Visual Video Skills** (`commercial` 161: `launch-film` 51, `ui-
 - [Editorial URL-to-Metric Cross-Device Explainer](https://motion3d.dev/skills/url-headline-metric-explainer/) *(Maintainer · Free MIT · `explainer` · `16:9` · `14s` · `beginner`)* — 14s 16:9 light-mode browser explainer gliding from URL entry through frosted KPI callouts to a synchronized desktop-mobile showcase.
 - [Halftone Dots Kinetic Print Loop](https://motion3d.dev/skills/halftone-dots-kinetic-loop/) *(Maintainer · Free MIT · `motion-craft` · `16:9` · `12s` · `intermediate`)* — 12s 16:9 Swiss lithographic loop driving a 64x36 halftone dot matrix through orbital wake ripples, moire patterns, and glyph slots.
 - [Halftone Vinyl Turntable Acoustic Loop](https://motion3d.dev/skills/halftone-vinyl-turntable-loop/) *(Maintainer · Free MIT · `motion-craft` · `16:9` · `12s` · `intermediate`)* — 12s 16:9 risograph-halftone direct-drive vinyl turntable loop with chromatic acoustic ripples, analog VU meters, and quartz fader.
+- [Additive Equation Formula Explainer](https://motion3d.dev/skills/additive-equation-explainer/) *(Maintainer · Free MIT · `explainer` · `16:9` · `14s` · `intermediate`)* — 14s 16:9 clean mathematical and conceptual explainer assembling modular equation cards into unified takeaways.
+- [Color Dot Burst Pop Motion Craft](https://motion3d.dev/skills/color-dot-burst-craft/) *(Maintainer · Free MIT · `motion-craft` · `16:9` · `12s` · `beginner`)* — 12s 16:9 tactile kinetic motion craft bursting vibrant dot matrices into crisp typographic statements.
 - [Horizon-Arc 3D Morph Reel](https://motion3d.dev/skills/horizon-arc-3d-morph-reel/) *(Maintainer · Free MIT · `motion-craft` · `16:9` · `20s` · `intermediate`)* — 20s 16:9 naked-eye 3D chronicle reel locking every era onto a unified 51.5% horizon-arc dome with orbital parallax, micro-relief lighting, tempo-adaptive Z-morphs, 3D curved typography, IMAX foreground spill, and seamless loop.
 - [Ink Crumble & Optical Scan Dissolve Craft](https://motion3d.dev/skills/ink-crumble-dissolve-craft/) *(Maintainer · Free MIT · `motion-craft` · `16:9` · `12s` · `advanced`)* — 12s 16:9 alabaster kinetic typography craft combining rack-focus display type, chromatic scan beam lock-in, dry-ink particle dissolution, and caret reformation.
 - [Retro Pixel & Arcade Terminal Promo](https://motion3d.dev/skills/retro-pixel-arcade-promo/) *(Maintainer · Free MIT · `motion-craft` · `16:9` · `18s` · `beginner`)* — 18s 16:9 retro developer promo uniting procedural bitmap typography, dual-pane CLI approvals, pixel cartridges, and dot-matrix stages.
