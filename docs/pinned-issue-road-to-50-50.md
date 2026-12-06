@@ -1,7 +1,7 @@
 # Road to 50+50 Unlock Vote — Vote Which 3D Templates, Components & Video Skills Go Free MIT Next!
 
 > **Status:** Ready-to-Paste Pinned GitHub Issue Draft (`awesome-3d-ai-websites`)
-> **Current Live Baseline:** **40 / 100 Free MIT Assets Unlocked** (`9` Free 3D Works + `31` Free Visual Video Skills out of **331** verified live assets; `12.65%` free ratio on skills) + **2 Free Zero-Login Browser 3D Tools**
+> **Current Live Baseline:** **41 / 100 Free MIT Assets Unlocked** (`9` Free 3D Works + `31` Free Visual Video Skills out of **332** verified live assets; `13.01%` free ratio on skills) + **2 Free Zero-Login Browser 3D Tools**
 
 Welcome to the community voting hub for **Motion3D's Road to 50+50**!
 
@@ -12,13 +12,13 @@ As community adoption of [`awesome-3d-ai-websites`](https://github.com/maomyu/aw
 ## Current Progress & Milestone Roadmap
 
 ```text
-Progress: [████████░░░░░░░░░░░░] 40 / 100 Free MIT Assets Unlocked (40%)
-          └─ Live Now: 9 Free 3D Works + 31 Free Video Skills (12.1% of 331 live catalog · 12.65% of 245 skills) + 2 Free Browser Tools
+Progress: [████████░░░░░░░░░░░░] 41 / 100 Free MIT Assets Unlocked (41%)
+          └─ Live Now: 9 Free 3D Works + 32 Free Video Skills (12.3% of 332 live catalog · 13.01% of 246 skills) + 2 Free Browser Tools
 ```
 
 | Milestone | GitHub Star Target | Free 3D Works | Free Video Skills | Total Free (MIT) | Unlocks Added | Status |
 |---|---|---:|---:|---:|---|---|
-| **Wave 7 (Live Now)** | Current (`86 + 245 = 331` live) | **9** | **31** | **40** | 9 works + 31 skills | **Live** |
+| **Wave 7 (Live Now)** | Current (`86 + 246 = 332` live) | **9** | **32** | **41** | 9 works + 32 skills | **Live** |
 | **Milestone 1** | **300 ★** | **15** | **37** | **52** | **+6 works & +6 skills** | **Next Up** |
 | **Milestone 2** | **1,000 ★** | **25** | **45** | **70** | +10 works & +8 skills | Planned |
 | **Milestone 3** | **2,500 ★** | **50** | **50** | **100** | +25 works & +5 skills | Goal |
@@ -93,7 +93,7 @@ Popular candidates you can preview at 60fps right now:
 - [`isoline-forge`](https://motion3d.dev/works/isoline-forge/) — Pure WebGL2 topographic contour shader carving vermilion isolines with cursor sculpting (`webgl-shader`).
 - [`vespera-chrome`](https://motion3d.dev/works/vespera-chrome/) — Seamless 10-second WebGL2 cobalt-and-pewter liquid chrome optical background with live controls (`ambient-background`).
 
-### Pillar 5 — Video Skills & Browser 3D Tools (`245` Live Skills · `31` Free MIT Today [12.65%] + `2` Free Browser Tools)
+### Pillar 5 — Video Skills & Browser 3D Tools (`246` Live Skills · `32` Free MIT Today [13.01%] + `2` Free Browser Tools)
 **Hubs:** [motion3d.dev/skills](https://motion3d.dev/skills/) (`commercial` 161 + `editorial-craft` 84) · [motion3d.dev/tools](https://motion3d.dev/tools/) (2 free zero-login tools: [WebGL Hero Generator](https://motion3d.dev/tools/webgl-hero-generator/) & [3D Showcase Mockup](https://motion3d.dev/tools/3d-showcase-mockup/))
 
 Browse all **214 Pro Video Skills** across `launch-film` (51), `ui-demo` (49), `brand-ident` (30), `social-short` (31), `explainer` (37), `motion-craft` (29), and `shot-pack` (18) at [motion3d.dev/skills](https://motion3d.dev/skills/) and drop any slug below to nominate it for the next 6 free MIT video skill unlocks!
@@ -103,7 +103,7 @@ Browse all **214 Pro Video Skills** across `launch-film` (51), `ui-demo` (49), `
 ## Already Unlocked Free MIT Today (`40` Live Assets)
 
 - **9 Free 3D Works**: `stratum-echo`, `solaia-louvre`, `cairn-seal`, `maren-desk`, `dither-tide`, `halftone-swell`, `pelagic-glass`, `noctis-loom`, `nocturne-veil`
-- **31 Free Video Skills**: Full list in [`docs/motion3d-directory.md`](motion3d-directory.md#5-video-skills--browser-3d-tools) & [motion3d.dev/skills/free](https://motion3d.dev/skills/free/)
+- **32 Free Video Skills**: Full list in [`docs/motion3d-directory.md`](motion3d-directory.md#5-video-skills--browser-3d-tools) & [motion3d.dev/skills/free](https://motion3d.dev/skills/free/)
 - **2 Free Browser 3D Tools**: [WebGL Hero Generator](https://motion3d.dev/tools/webgl-hero-generator/) · [3D Showcase Mockup](https://motion3d.dev/tools/3d-showcase-mockup/)
 
 Drop your votes below — let's build the best open 3D & Agent Video starter library on GitHub together!
