@@ -1,6 +1,6 @@
 # Motion3D Complete Taxonomy v2 Directory (91 3D Works · 39 Free Video Skills · 4 MIT Design Skills · 3 Browser Tools)
 
-> Full canonical index of all **91 live 60fps Motion3D web works** (`9` Free MIT + `82` Pro Showcases), all **39 permanently free MIT Video Skills** (out of **303** live skills, `12.87%` free ratio), **4 Free MIT Design & 3D Craft Skills**, and **3 zero-login Browser 3D Tools** (**394** core assets + **3** tools + **4** craft skills, installable via `motion3d-mcp@1.3.0`), organized strictly by Motion3D's **Taxonomy v2 (`5 + 1` Pillars)**.
+> Full canonical index of all **91 live 60fps Motion3D web works** (`9` Free MIT + `82` Pro Showcases), all **39 permanently free MIT Video Skills** (out of **304** live skills, `12.83%` free ratio), **4 Free MIT Design & 3D Craft Skills**, and **3 zero-login Browser 3D Tools** (**395** core assets + **3** tools + **4** craft skills, installable via `motion3d-mcp@1.3.0`), organized strictly by Motion3D's **Taxonomy v2 (`5 + 1` Pillars)**.
 > Return to the balanced community awesome list: [`README.md`](../README.md) · Vote on the next Free MIT unlocks: [`docs/pinned-issue-road-to-50-50.md`](pinned-issue-road-to-50-50.md).
 
 ## Taxonomy v2 Snapshot
@@ -11,7 +11,7 @@
 | **2. Sections** (`sections`) | [motion3d.dev/sections](https://motion3d.dev/sections/) | **29** | **1** (`stratum-echo`) |
 | **3. Components** (`components`) | [motion3d.dev/components](https://motion3d.dev/components/) | **15** | **3** (`cairn-seal`, `maren-desk`, `solaia-louvre`) |
 | **4. Scenes & Shaders** (`scenes-shaders`) | [motion3d.dev/scenes-shaders](https://motion3d.dev/scenes-shaders/) | **20** | **5** (`dither-tide`, `halftone-swell`, `noctis-loom`, `nocturne-veil`, `pelagic-glass`) |
-| **5. Video Skills** (`video-skills`) | [motion3d.dev/skills](https://motion3d.dev/skills/) | **303** | **39** (`commercial` 23 + `editorial-craft` 16) |
+| **5. Video Skills** (`video-skills`) | [motion3d.dev/skills](https://motion3d.dev/skills/) | **304** | **39** (`commercial` 23 + `editorial-craft` 16) |
 | **+ Tools & MIT Design Skills** (`assets-tools`) | [motion3d.dev/tools](https://motion3d.dev/tools/) · [Agent Skills](https://motion3d.dev/assets/agent-skills/) | **7** | **3 Tools + 4 MIT Design Skills** *(100% Free)* |
 
 **8 Pure Business Industries**: [AI & Frontier Tech](https://motion3d.dev/industry/ai-tech/) (`17`) · [SaaS & Fintech](https://motion3d.dev/industry/saas-fintech/) (`9`) · [Ecommerce & DTC](https://motion3d.dev/industry/ecommerce-dtc/) (`6`) · [Luxury, Fashion & Fragrance](https://motion3d.dev/industry/luxury-fashion/) (`9`) · [Design Studio & Portfolio](https://motion3d.dev/industry/studio-portfolio/) (`13`) · [Architecture, Space & Travel](https://motion3d.dev/industry/architecture-travel/) (`13`) · [Automotive, Mobility & Hardware](https://motion3d.dev/industry/automotive-hardware/) (`10`) · [Culture, Food & Media](https://motion3d.dev/industry/culture-food-media/) (`14`)
@@ -185,7 +185,7 @@ Canonical Hub: [motion3d.dev/scenes-shaders/](https://motion3d.dev/scenes-shader
 
 ## 5. Video Skills & Browser 3D Tools
 
-Browse all **303 Visual Video Skills** (`commercial` 202: `launch-film` 61, `ui-demo` 61, `brand-ident` 37, `social-short` 43; `editorial-craft` 101: `explainer` 46, `motion-craft` 37, `shot-pack` 18) at [motion3d.dev/skills](https://motion3d.dev/skills/) and all **39 Free MIT Video Skills** (`12.87%` free ratio) at [motion3d.dev/skills/free](https://motion3d.dev/skills/free/).
+Browse all **304 Visual Video Skills** (`commercial` 203: `launch-film` 61, `ui-demo` 61, `brand-ident` 38, `social-short` 43; `editorial-craft` 101: `explainer` 46, `motion-craft` 37, `shot-pack` 18) at [motion3d.dev/skills](https://motion3d.dev/skills/) and all **39 Free MIT Video Skills** (`12.83%` free ratio) at [motion3d.dev/skills/free](https://motion3d.dev/skills/free/).
 
 ### Browser 3D Tools & MIT Design Skills (`assets-tools` · 3 Tools + 4 MIT Craft Skills) — [Tools](https://motion3d.dev/tools/) · [Design Skills](https://motion3d.dev/assets/agent-skills/)
 
