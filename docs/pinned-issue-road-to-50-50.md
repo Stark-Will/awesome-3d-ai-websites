@@ -26,7 +26,7 @@ Progress: [██████████░░░░░░░░░░] 49 / 10
 Every newly unlocked asset is published simultaneously to:
 1. [`motion3d.dev/free`](https://motion3d.dev/free/) & [`motion3d.dev/skills/free`](https://motion3d.dev/skills/free/)
 2. Zero-MCP Shadcn CLI registry (`npx shadcn@latest add https://motion3d.dev/r/<slug>.json`)
-3. Anonymous [`motion3d-mcp@1.3.0`](https://github.com/maomyu/motion3d-mcp) & [`motion3d-skills`](https://github.com/maomyu/motion3d-skills)
+3. Anonymous [`motion3d-mcp@1.3.1`](https://github.com/maomyu/motion3d-mcp) & [`motion3d-skills`](https://github.com/maomyu/motion3d-skills)
 
 ---
 

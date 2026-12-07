@@ -110,14 +110,14 @@ Open-source MCP servers, agent skill packs, and programmatic video engines built
 - [Three.js Resources](https://threejsresources.com) — Community-curated hub of Three.js libraries, shaders, demos, and educational guides.
 - [24fps Agent Skills](https://24fps.dev/skills) — Curated directory of agent skills for motion graphics, product launch videos, and programmatic animation.
 - [motion3d-skills](https://github.com/maomyu/motion3d-skills) *(Maintainer · Free MIT)* — Offline starter skills (2 HTML-to-MP4 video skills + 1 WebGL2 shader + 4 MIT design & 3D craft skills) and Taxonomy v2 router to 49 free MIT assets.
-- [motion3d-mcp](https://github.com/maomyu/motion3d-mcp) *(Maintainer · Free MIT · `v1.3.0`)* — Official MCP server (`motion3d-mcp@1.3.0`) for Taxonomy v2 catalog search and zero-key install of 49 free MIT assets across 395 live works & skills.
+- [motion3d-mcp](https://github.com/maomyu/motion3d-mcp) *(Maintainer · Free MIT · `v1.3.1`)* — Official MCP server (`motion3d-mcp@1.3.1`) for Taxonomy v2 catalog search, guided beginner prompts, and zero-key install of 49 free MIT assets across 395 live works & skills.
 - [Motion3D Shadcn Registry](https://motion3d.dev/r/registry.json) *(Maintainer · Free MIT)* — Zero-MCP `npx shadcn@latest add` registry serving 9 standalone 60fps 3D/WebGL starter blocks.
 
 ---
 
 ## Motion3D 5-Pillar Showcase & Free MIT Starters
 
-Curated highlights maintained by [Motion3D](https://motion3d.dev) organized across its **5 Taxonomy v2 Pillars** (`395` verified assets = `91` 3D works [9 Free MIT] + `304` Video Skills [40 Free MIT, 13.16%] = `49` Free MIT, plus `4` Free MIT Design & 3D Craft Skills and `3` free zero-login browser 3D tools). Every free MIT block installs anonymously via `npx shadcn@latest add` or `motion3d-mcp@1.3.0`. Browse all 91 works and 40 free video skills in [`docs/motion3d-directory.md`](docs/motion3d-directory.md).
+Curated highlights maintained by [Motion3D](https://motion3d.dev) organized across its **5 Taxonomy v2 Pillars** (`395` verified assets = `91` 3D works [9 Free MIT] + `304` Video Skills [40 Free MIT, 13.16%] = `49` Free MIT, plus `4` Free MIT Design & 3D Craft Skills and `3` free zero-login browser 3D tools). Every free MIT block installs anonymously via `npx shadcn@latest add` or `motion3d-mcp@1.3.1`. Browse all 91 works and 40 free video skills in [`docs/motion3d-directory.md`](docs/motion3d-directory.md).
 
 <table>
   <tr>
@@ -198,7 +198,7 @@ Deterministic HTML-to-MP4 Agent Skills across `commercial` (203: `launch-film` 6
 - [VFX 4-Layer Flipbook Generator](https://motion3d.dev/tools/vfx-flipbook-generator/) *(Maintainer · Free Tool)* — Zero-login procedural 16-frame 4x4 white-channel VFX spritesheet generator exporting 1024x1024 transparent PNG, Three.js GLSL shaders & WebM loops.
 - [4 Free MIT Design & 3D Craft Agent Skills](https://motion3d.dev/assets/agent-skills/) *(Maintainer · Free MIT)* — `extract-design-md`, `threejs-60fps-craft`, `web-taste-100-audit`, and `image-to-3d-hero` for Claude Code, Cursor & Codex.
 
-> Explore all **91 live 3D works** and all **40 free MIT video skills** in [`docs/motion3d-directory.md`](docs/motion3d-directory.md), or install free MIT starters via `npx skills add maomyu/motion3d-skills` and `claude mcp add motion3d -- npx -y motion3d-mcp` (`motion3d-mcp@1.3.0`).
+> Explore all **91 live 3D works** and all **40 free MIT video skills** in [`docs/motion3d-directory.md`](docs/motion3d-directory.md), or install free MIT starters via `npx skills add maomyu/motion3d-skills` and `claude mcp add motion3d -- npx -y motion3d-mcp` (`motion3d-mcp@1.3.1`).
 
 ---
 
@@ -233,7 +233,7 @@ Review the 5-Pillar candidate nominations and voting guide in [`docs/pinned-issu
 **`awesome-3d-ai-websites`** 是一份面向 3D Web 开发者与 AI 编程智能体（Claude Code、Cursor、Codex、Antigravity、OpenClaw）的社区精选清单：
 
 - **坚持社区生态平衡（63% 独立开源与顶级标杆）**：收录 Bruno Simon、Lusion、Active Theory、Igloo Inc.、Codrops、Shadertoy、Three.js、React Three Fiber、Drei、TresJS、OGL、GSAP、Lenis、Lygia、Remotion、HyperFrames、BlenderMCP 等 **52 项** 独立社区标杆、引擎、着色器与性能工具。
-- **按五大支柱重组的维护方（[Motion3D](https://motion3d.dev/zh/)）免费起步包**：按 **3D 整站（27）** · **首屏与区块（29）** · **交互组件（15）** · **场景与着色器（20）** · **视频 Skills（304）、4 套免费 MIT 设计 Skills 与 3 款免费在线 3D 工具** 清晰呈现，含 9 款永久免费 MIT 3D 区块（支持 `npx shadcn@latest add` 一键安装）与 40 款免费 HTML-to-MP4 视频技能（技能免费率 13.16%，合计 49 款永久免费 MIT 商用资产 + 4 套设计 Skills，适配 `motion3d-mcp@1.3.0`）；完整 91 套 3D 作品与 40 套免费视频技能目录见 [`docs/motion3d-directory.md`](docs/motion3d-directory.md)。
+- **按五大支柱重组的维护方（[Motion3D](https://motion3d.dev/zh/)）免费起步包**：按 **3D 整站（27）** · **首屏与区块（29）** · **交互组件（15）** · **场景与着色器（20）** · **视频 Skills（304）、4 套免费 MIT 设计 Skills 与 3 款免费在线 3D 工具** 清晰呈现，含 9 款永久免费 MIT 3D 区块（支持 `npx shadcn@latest add` 一键安装）与 40 款免费 HTML-to-MP4 视频技能（技能免费率 13.16%，合计 49 款永久免费 MIT 商用资产 + 4 套设计 Skills，适配 `motion3d-mcp@1.3.1`）；完整 91 套 3D 作品与 40 套免费视频技能目录见 [`docs/motion3d-directory.md`](docs/motion3d-directory.md)。
 - **欢迎提交 PR 与社区投票**：欢迎补充优质 3D 开源网站/工具（见 [CONTRIBUTING.md](CONTRIBUTING.md)），也欢迎参考 [`docs/pinned-issue-road-to-50-50.md`](docs/pinned-issue-road-to-50-50.md) 为下一批 MIT 免费解锁作品投票。
 
 ---

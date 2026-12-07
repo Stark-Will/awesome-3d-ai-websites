@@ -1,6 +1,6 @@
 # Motion3D Complete Taxonomy v2 Directory (91 3D Works · 40 Free Video Skills · 4 MIT Design Skills · 3 Browser Tools)
 
-> Full canonical index of all **91 live 60fps Motion3D web works** (`9` Free MIT + `82` Pro Showcases), all **40 permanently free MIT Video Skills** (out of **304** live skills, `13.16%` free ratio), **4 Free MIT Design & 3D Craft Skills**, and **3 zero-login Browser 3D Tools** (**395** core assets + **3** tools + **4** craft skills, installable via `motion3d-mcp@1.3.0`), organized strictly by Motion3D's **Taxonomy v2 (`5 + 1` Pillars)**.
+> Full canonical index of all **91 live 60fps Motion3D web works** (`9` Free MIT + `82` Pro Showcases), all **40 permanently free MIT Video Skills** (out of **304** live skills, `13.16%` free ratio), **4 Free MIT Design & 3D Craft Skills**, and **3 zero-login Browser 3D Tools** (**395** core assets + **3** tools + **4** craft skills, installable via `motion3d-mcp@1.3.1`), organized strictly by Motion3D's **Taxonomy v2 (`5 + 1` Pillars)**.
 > Return to the balanced community awesome list: [`README.md`](../README.md) · Vote on the next Free MIT unlocks: [`docs/pinned-issue-road-to-50-50.md`](pinned-issue-road-to-50-50.md).
 
 ## Taxonomy v2 Snapshot
