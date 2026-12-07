@@ -1,7 +1,7 @@
 # Road to 50+50 Unlock Vote — Vote Which 3D Templates, Components & Video Skills Go Free MIT Next!
 
 > **Status:** Ready-to-Paste Pinned GitHub Issue Draft (`awesome-3d-ai-websites`)
-> **Current Live Baseline:** **48 / 100 Free MIT Assets Unlocked** (`9` Free 3D Works + `39` Free Visual Video Skills out of **395** verified live assets; `12.83%` free ratio on skills) + **4 Free MIT Design & 3D Craft Skills** + **3 Free Zero-Login Browser 3D Tools**
+> **Current Live Baseline:** **49 / 100 Free MIT Assets Unlocked** (`9` Free 3D Works + `40` Free Visual Video Skills out of **395** verified live assets; `13.16%` free ratio on skills) + **4 Free MIT Design & 3D Craft Skills** + **3 Free Zero-Login Browser 3D Tools**
 
 Welcome to the community voting hub for **Motion3D's Road to 50+50**!
 
@@ -12,14 +12,14 @@ As community adoption of [`awesome-3d-ai-websites`](https://github.com/maomyu/aw
 ## Current Progress & Milestone Roadmap
 
 ```text
-Progress: [██████████░░░░░░░░░░] 48 / 100 Free MIT Assets Unlocked (48%)
-          └─ Live Now: 9 Free 3D Works + 39 Free Video Skills (12.2% of 395 live catalog · 12.83% of 304 skills) + 4 MIT Design Skills + 3 Free Browser Tools
+Progress: [██████████░░░░░░░░░░] 49 / 100 Free MIT Assets Unlocked (49%)
+          └─ Live Now: 9 Free 3D Works + 40 Free Video Skills (12.4% of 395 live catalog · 13.16% of 304 skills) + 4 MIT Design Skills + 3 Free Browser Tools
 ```
 
 | Milestone | GitHub Star Target | Free 3D Works | Free Video Skills | Total Free (MIT) | Unlocks Added | Status |
 |---|---|---:|---:|---:|---|---|
-| **Stage 2 (Live Now)** | Current (`91 + 304 = 395` live) | **9** | **39** | **48** | 9 works + 39 skills | **Live** |
-| **Milestone 1** | **300 ★** | **15** | **39** | **54** | **+6 works** | **Next Up** |
+| **Stage 2 (Live Now)** | Current (`91 + 304 = 395` live) | **9** | **40** | **49** | 9 works + 40 skills | **Live** |
+| **Milestone 1** | **300 ★** | **15** | **40** | **54** | **+6 works** | **Next Up** |
 | **Milestone 2** | **1,000 ★** | **25** | **45** | **70** | +10 works & +8 skills | Planned |
 | **Milestone 3** | **2,500 ★** | **50** | **50** | **100** | +25 works & +5 skills | Goal |
 
@@ -93,17 +93,17 @@ Popular candidates you can preview at 60fps right now:
 - [`isoline-forge`](https://motion3d.dev/works/isoline-forge/) — Pure WebGL2 topographic contour shader carving vermilion isolines with cursor sculpting (`webgl-shader`).
 - [`vespera-chrome`](https://motion3d.dev/works/vespera-chrome/) — Seamless 10-second WebGL2 cobalt-and-pewter liquid chrome optical background with live controls (`ambient-background`).
 
-### Pillar 5 — Video Skills, MIT Design Skills & Browser 3D Tools (`304` Live Skills · `39` Free MIT Today [12.83%] + `4` MIT Design Skills + `3` Free Browser Tools)
+### Pillar 5 — Video Skills, MIT Design Skills & Browser 3D Tools (`304` Live Skills · `40` Free MIT Today [13.16%] + `4` MIT Design Skills + `3` Free Browser Tools)
 **Hubs:** [motion3d.dev/skills](https://motion3d.dev/skills/) (`commercial` 203 + `editorial-craft` 101) · [motion3d.dev/tools](https://motion3d.dev/tools/) (3 free zero-login tools: [WebGL Hero Generator](https://motion3d.dev/tools/webgl-hero-generator/), [3D Showcase Mockup](https://motion3d.dev/tools/3d-showcase-mockup/) & [VFX Flipbook Generator](https://motion3d.dev/tools/vfx-flipbook-generator/)) · [4 Free MIT Design Skills](https://motion3d.dev/assets/agent-skills/)
 
-Browse all **265 Pro Video Skills** across `launch-film` (61), `ui-demo` (61), `brand-ident` (38), `social-short` (43), `explainer` (46), `motion-craft` (37), and `shot-pack` (18) at [motion3d.dev/skills](https://motion3d.dev/skills/) and drop any slug below to nominate it for the next free MIT video skill unlocks!
+Browse all **264 Pro Video Skills** across `launch-film` (61), `ui-demo` (61), `brand-ident` (38), `social-short` (43), `explainer` (46), `motion-craft` (37), and `shot-pack` (18) at [motion3d.dev/skills](https://motion3d.dev/skills/) and drop any slug below to nominate it for the next free MIT video skill unlocks!
 
 ---
 
-## Already Unlocked Free MIT Today (`48` Commercial Assets + `4` Design Skills + `3` Tools)
+## Already Unlocked Free MIT Today (`49` Commercial Assets + `4` Design Skills + `3` Tools)
 
 - **9 Free 3D Works**: `stratum-echo`, `solaia-louvre`, `cairn-seal`, `maren-desk`, `dither-tide`, `halftone-swell`, `pelagic-glass`, `noctis-loom`, `nocturne-veil`
-- **39 Free Video Skills**: Full list in [`docs/motion3d-directory.md`](motion3d-directory.md#5-video-skills--browser-3d-tools) & [motion3d.dev/skills/free](https://motion3d.dev/skills/free/)
+- **40 Free Video Skills**: Full list in [`docs/motion3d-directory.md`](motion3d-directory.md#5-video-skills--browser-3d-tools) & [motion3d.dev/skills/free](https://motion3d.dev/skills/free/)
 - **4 Free MIT Design & 3D Craft Skills**: `extract-design-md`, `threejs-60fps-craft`, `web-taste-100-audit`, `image-to-3d-hero` ([Hub](https://motion3d.dev/assets/agent-skills/))
 - **3 Free Browser 3D Tools**: [WebGL Hero Generator](https://motion3d.dev/tools/webgl-hero-generator/) · [3D Showcase Mockup](https://motion3d.dev/tools/3d-showcase-mockup/) · [VFX 4-Layer Flipbook Generator](https://motion3d.dev/tools/vfx-flipbook-generator/)
 
